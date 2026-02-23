@@ -1,0 +1,28 @@
+{
+  "config": {
+    "modules": {
+      "reranker": true,
+      "hypothetical_questions": false,
+      "personal_rag": false,
+      "weighted_selector": true
+    },
+    "dataset": "quiz_completo.csv",
+    "kb_path": "knowledge_base_Walter.md",
+    "num_samples": 60
+  },
+  "timestamp": "20260125_103623",
+  "metrics": {
+    "total_questions": 60,
+    "correct": 59,
+    "wrong": 1,
+    "accuracy": 0.9833333333333333,
+    "avg_response_time": 6.513527790705363,
+    "avg_confidence": 0.9933333333333334,
+    "accuracy_per_answer": {
+      "A": 1.0,
+      "B": 1.0,
+      "C": 1.0,
+      "D": 0.9333333333333333
+    }
+  }
+}

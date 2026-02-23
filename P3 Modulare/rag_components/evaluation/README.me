@@ -1,0 +1,147 @@
+# RAG Components - Evaluation Module
+
+Modulo per valutazione end-to-end della pipeline RAG usando RAGAS framework.
+
+## Overview
+
+Questo modulo fornisce:
+- **RAGASEvaluator**: Valutazione singola con 5 metriche RAGAS
+- **BatchComparison**: Confronto multi-configurazione automatizzato
+- **Metriche**: Context Precision/Recall, Faithfulness, Answer Relevancy/Correctness
+
+## Usage
+
+### Single Evaluation
+
+```python
+from rag_components.evaluation import RAGASEvaluator
+from rag_components.core.config import RAGConfig
+from rag_components.pipeline import ModularPipeline
+
+# Setup
+config = RAGConfig()
+pipeline = ModularPipeline(config)
+
+# Evaluate
+evaluator = RAGASEvaluator(
+    pipeline=pipeline,
+    dataset_path="dataset_qa_completo.jsonl",
+    config=config
+)
+
+results = evaluator.evaluate(sample_size=50)
+evaluator.save_results(results, "results.json")
+```
+
+### Batch Comparison
+
+```python
+from rag_components.evaluation import BatchComparison
+from pathlib import Path
+
+comparison = BatchComparison(
+    dataset_path="dataset_qa_completo.jsonl",
+    project_root=Path(".")
+)
+
+results = comparison.run_comparison(samples=30)
+comparison.generate_comparison_report(results, "report.md")
+```
+
+## CLI Scripts
+
+### run_ragas_eval.py
+
+Esegue singola valutazione:
+
+```bash
+# Quick test
+python run_ragas_eval.py --quick
+
+# Standard
+python run_ragas_eval.py --samples 50
+
+# Full dataset
+python run_ragas_eval.py --full
+
+# With personalization
+python run_ragas_eval.py --samples 50 --enable-personalization
+```
+
+### batch_ragas_comparison.py
+
+Confronta 4 configurazioni automaticamente:
+
+```bash
+python batch_ragas_comparison.py --samples 100
+```
+
+Genera:
+- `comparison_report.md` - Report comparativo
+- `comparison_results.csv` - Dati per grafici
+- Directory per ogni configurazione con risultati dettagliati
+
+## Metrics
+
+### Retrieval Stage
+- **Context Precision**: % di documenti recuperati realmente rilevanti
+- **Context Recall**: Copertura delle informazioni rilevanti
+
+### Generation Stage
+- **Faithfulness**: Fedeltà della risposta al contesto
+- **Answer Relevancy**: Rilevanza della risposta alla domanda
+
+### End-to-End
+- **Answer Correctness**: Combinazione di semantic similarity + factuality
+
+## Requirements
+
+```bash
+pip install ragas datasets --break-system-packages
+```
+
+## Integration
+
+Questo modulo è progettato per integrarsi perfettamente con:
+- `rag_components.core.config.RAGConfig`
+- `rag_components.pipeline.ModularPipeline`
+- Dataset format: JSONL con campi `domanda` e `risposta`
+
+## Output Format
+
+### results.json
+```json
+{
+  "context_precision": 0.85,
+  "context_recall": 0.82,
+  "faithfulness": 0.91,
+  "answer_relevancy": 0.87,
+  "answer_correctness": 0.84,
+  "total_samples": 50,
+  "avg_latency": 1.2,
+  "cache_hit_rate": 0.42,
+  "per_specialization": {...}
+}
+```
+
+### report.md
+Markdown report leggibile con breakdown per specializzazione e interpretazione metriche.
+
+## For Thesis
+
+Il modulo è ottimizzato per evaluation academica:
+- Metriche state-of-the-art (RAGAS)
+- Confronto multi-configurazione automatico
+- Export CSV per grafici
+- Report markdown per thesis
+- Breakdown per dominio/specializzazione
+
+Vedi `THESIS_CHECKLIST.txt` per workflow completo.
+
+## Version
+
+1.0.0 - Stable release
+
+## License
+
+Part of RAG Components framework

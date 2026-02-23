@@ -1,0 +1,709 @@
+{
+  "content_hash": "afbcbf3a1259057cc0761bae36c59a70",
+  "config": {
+    "num_questions_per_doc": 3,
+    "temperature": 0.7
+  },
+  "questions": [
+    {
+      "doc_idx": 0,
+      "doc_title": "Doc_0",
+      "doc_content": "Le tappe necessarie per portare un modello da un esperimento alla produzione sono elencate in diverse fasi del ciclo di vita del modello.\n\nLa fase di Sviluppo e Sperimentazione include la pulizia dei dati, l'ingegneria delle feature (Feature Engineering) e l'addestramento iniziale del modello.\n\nIl modello addestrato (artefatto) e l'ambiente di esecuzione (container/immagine Docker) sono i principali prodotti della fase di Integrazione e Rilascio.\n\nLa **Product Discovery** è la fase iniziale per comprendere il problema e convalidare le soluzioni (es. interviste, prototipi, A/B testing).\n\nL'obiettivo della **Product Discovery** è ridurre il rischio.",
+      "questions": [
+        "Quali attività sono comprese nella fase di Sviluppo e Sperimentazione?",
+        "Che cosa rappresentano i principali prodotti della fase di Integrazione e Rilascio?",
+        "Per quale scopo viene utilizzata la fase di Product Discovery?"
+      ]
+    },
+    {
+      "doc_idx": 1,
+      "doc_title": "Doc_1",
+      "doc_content": "La Conversion Rate Optimization (CRO) è il processo sistematico per aumentare la percentuale di visitatori di un sito web che compiono un'azione desiderata (conversione), senza incrementare il traffico.\n\nL'obiettivo della CRO è massimizzare il profitto per ogni sessione utente.\n\nIl Tasso di Conversione (CVR) è la percentuale di visitatori che completano l'acquisto rispetto al totale delle sessioni.\n\nLa Formula per calcolare il CVR è: CVR = (Numero di Acquisti / Numero di Sessioni) * 100.\n\nL'obiettivo del CVR è misurare l'efficacia del funnel di vendita.",
+      "questions": [
+        "Qual è la definizione della Conversion Rate Optimization (CRO)?",
+        "Come si calcola il Tasso di Conversione (CVR)?",
+        "Qual è l'obiettivo principale del Tasso di Conversione (CVR)?"
+      ]
+    },
+    {
+      "doc_idx": 2,
+      "doc_title": "Doc_2",
+      "doc_content": "L'A/B Testing (Sperimentazione) ha lo scopo di confrontare due versioni (A e B) di una pagina per determinare quale converte meglio.\n\nLe fasi di Penetration Testing includono Ricognizione, Scansione, Ottenimento dell'Accesso, Mantenimento dell'Accesso, Pulizia delle Tracce e Reportistica.\n\nA/B Testing Continuo consiste nel testare simultaneamente diverse creative (immagini/video), copy (titoli/descrizioni) e call-to-action per identificare le combinazioni vincenti.\n\nElementi da testare durante A/B Testing Continuo includono creative, copy e call-to-action.\n\nA/B Testing Continuo serve per massimizzare il CTR (Click-Through Rate) e il CVR (Conversion Rate).",
+      "questions": [
+        "Quali sono i principali elementi da testare durante un A/B Testing Continuo?",
+        "Perché si utilizza l'A/B Testing Continuo?",
+        "Quali sono le fasi principali del Penetration Testing?"
+      ]
+    },
+    {
+      "doc_idx": 3,
+      "doc_title": "Doc_3",
+      "doc_content": "La **Product Delivery** è la fase di costruzione effettiva della soluzione con i team di sviluppo (es. sprint Scrum, CI/CD).\n\nGli **Obiettivi OKR (Objectives and Key Results)** sono obiettivi ambiziosi (O) misurati da risultati chiavi quantificabili (KR).\n\nGli **Obiettivi OKR** vengono utilizzati nel **Product Management** per allineare i team (sviluppo, marketing, vendita) agli stessi risultati aziendali (Outcome) invece che solo alle attività (Output).\n\nIl Development Team è il gruppo multifunzionale responsabile di produrre un incremento 'Done' (funzionante) ad ogni Sprint.\n\nUn Sprint è un ciclo di tempo fisso e breve (solitamente 2-4 settimane) in cui viene creato un incremento del prodotto potenzialmente rilasciabile.\n\nUn incremento del prodotto potenzialmente rilasciabile è quello che viene creato durante un Sprint.\n\nGli eventi chiave di un Sprint sono Sprint Planning, Daily Scrum (15 min), Sprint Review e Sprint Retrospective.\n\nLa velocità (Velocity) è la quantità media di lavoro (misurata in Punti Storia o ore) che il team completa in uno Sprint.\n\nLa velocità serve per la pianificazione futura (previsione) e per misurare la stabilità del team, non per valutare la performance individuale.\n\nLa riunione retrospettiva ha come obiettivo il miglioramento continuo.\n\nIl team identifica durante la riunione retrospettiva cosa è andato bene e cosa può essere migliorato nel processo di lavoro.\n\nLa riunione retrospettiva porta a azioni concrete da implementare nel prossimo Sprint.",
+      "questions": [
+        "Qual è l'obiettivo degli Obiettivi OKR nel Product Management?",
+        "Qual è la durata tipica di un Sprint?",
+        "Che cosa determina la velocità di un team di sviluppo in un Sprint?"
+      ]
+    },
+    {
+      "doc_idx": 4,
+      "doc_title": "Doc_4",
+      "doc_content": "La Pagina Prodotto (PDP) ha come focus aumentare la fiducia e ridurre l'ansia d'acquisto.\n\nGli Elementi Cruciali della Pagina Prodotto (PDP) includono le recensioni (Riprova Sociale), la trasparenza su spedizione/resi e un CTA visibile ('Acquista Ora').\n\nIl Checkout Flow ha come focus minimizzare lo sforzo cognitivo e fisico dell'utente.\n\nUna Best Practice per il Checkout Flow è abilitare il Checkout Ospite.\n\nUna Best Practice per il Checkout Flow è usare l'Auto-Compilazione.\n\nUna Best Practice per il Checkout Flow è ridurre i campi del modulo all'essenziale.\n\nUna Best Practice per il Checkout Flow è mostrare un Indicatore di Progresso.\n\nGli algoritmi di Machine Learning ottimizzano predittivamente il 'ricettario' nutritivo e il controllo ambientale per massimizzare la resa e minimizzare i consumi.\n\nIl **Framework di Prioritizzazione (RICE)** è un metodo di scoring per classificare le funzionalità nel backlog.\n\nIl **Framework di Prioritizzazione (RICE)** utilizza i criteri **R**each (portata), **I**mpact (impatto), **C**onfidence (fiducia), **E**ffort (sforzo).\n\nIl **Framework di Prioritizzazione (RICE)** permette di prendere decisioni basate su dati e non su opinioni.\n\nQualità dell'Annuncio (Quality Score) è un punteggio (es. Google Ads) che valuta la pertinenza di una keyword, dell'annuncio e della landing page.\n\nUn Quality Score elevato riduce il CPC (Costo Per Click) e migliora la posizione dell'annuncio (Ad Rank).",
+      "questions": [
+        "Quali sono gli elementi cruciali della Pagina Prodotto (PDP)?",
+        "Come si ottimizza il Checkout Flow per minimizzare lo sforzo dell'utente?",
+        "Quali sono i criteri utilizzati dal Framework di Prioritizzazione (RICE)?"
+      ]
+    },
+    {
+      "doc_idx": 5,
+      "doc_title": "Doc_5",
+      "doc_content": "LTV:CAC > 3:1 è un benchmark ideale per un'azienda SaaS.\n\nFlusso Continuo è il processo di velocizzare il passaggio di valore dal codice iniziale alla produzione (riduzione del *bottleneck*).\n\nObiettivo di Continuous Integration (CI) è l'integrazione e testing automatici delle modifiche del codice in un repository centrale, più volte al giorno.\n\nVantaggio di Continuous Integration (CI) è identificare e risolvere i conflitti (merge conflicts) e i bug di integrazione il prima possibile.\n\nContinuous Delivery garantisce che il codice sia sempre pronto per il rilascio in produzione (fino a uno stadio di staging).\n\nContinuous Deployment è il processo in cui il codice che supera tutti i test viene rilasciato automaticamente in produzione senza intervento umano.\n\nCI/CD per ML (Continuous Integration/Continuous Deployment for Machine Learning) include l'automatico testing del codice, il testing del modello (performance su set di validazione) e il rilascio in un ambiente di staging o produzione.\n\nLa **Minimum Viable Product (MVP)** è la versione del nuovo prodotto con il minimo set di funzionalità essenziali per soddisfare i primi clienti e raccogliere feedback validato.\n\nLo scopo della **Minimum Viable Product (MVP)** è testare l'ipotesi di valore fondamentale il più rapidamente possibile.",
+      "questions": [
+        "Qual è il benchmark ideale per un'azienda SaaS according to il documento?",
+        "Qual è il vantaggio di Continuous Integration nel processo di sviluppo software?",
+        "Cosa distingue Continuous Delivery da Continuous Deployment?"
+      ]
+    },
+    {
+      "doc_idx": 6,
+      "doc_title": "Doc_6",
+      "doc_content": "Proof-of-Work (PoW) richiede ai minatori di risolvere problemi matematici complessi (mining) per validare i blocchi.\n\nProof-of-Stake (PoS) seleziona i validatori in base alla quantità di valuta che 'mettono in stake' (bloccano) come garanzia.\n\nProof-of-Work (PoW) offre massima sicurezza contro il double-spending (doppia spesa).\n\nProof-of-Stake (PoS) ha come svantaggio il rischio di centralizzazione del potere decisionale.",
+      "questions": [
+        "Quali problemi matematici complessi devono risolvere i minatori per validare i blocchi in Proof-of-Work?",
+        "Come seleziona Proof-of-Stake i validatori?",
+        "Perché Proof-of-Work offre massima sicurezza contro il double-spending?"
+      ]
+    },
+    {
+      "doc_idx": 7,
+      "doc_title": "Doc_7",
+      "doc_content": "AUC, Sensibilità (Recall) e Specificità sono le metriche cruciali per validare l'accuratezza di un modello predittivo *in silico*.\n\nI tre obiettivi fondamentali che ogni sistema di sicurezza deve raggiungere sono la Confidenzialità, l'Integrità e la Disponibilità.\n\nHashing è un metodo per garantire l'integrità dei dati.\n\nBackup e Ridondanza sono metodi per assicurare la disponibilità dei dati.\n\nAuditing regolari e l'uso di metriche di fairness (equità) garantiscono risultati imparziali nel processo decisionale.\n\nL'obiettivo di IaC è garantire coerenza, ridurre l'errore umano e rendere la configurazione ripetibile e scalabile.\n\nÈ cruciale per la conformità normativa (es. non-discriminazione) e per il debugging utilizzare strumenti di spiegazione delle previsioni del modello.\n\nStrumenti come SHAP o LIME generano spiegazioni per le previsioni del modello, garantendo la trasparenza.\n\nI meccanismi di consenso garantiscono l'accordo sullo stato della rete e l'immutabilità.\n\nLe **metriche di Data Quality (DQ)** includono l'accuratezza, la completezza e la coerenza.\n\nI dati devono essere uniformi e non contraddittori tra i diversi sistemi per garantire la coerenza.",
+      "questions": [
+        "Quali sono i tre obiettivi fondamentali che ogni sistema di sicurezza deve raggiungere?",
+        "Quali sono i metodi usati per assicurare la disponibilità dei dati?",
+        "Quali strumenti possono essere utilizzati per garantire la trasparenza nelle previsioni del modello?"
+      ]
+    },
+    {
+      "doc_idx": 8,
+      "doc_title": "Doc_8",
+      "doc_content": "La risoluzione temporale può essere espressa in termini come una volta al giorno.\n\nLe decisioni sono influenzate dal modo in cui le opzioni vengono presentate (o incorniciate).\n\nMantenere un prezzo di acquisto iniziale come punto di riferimento irrealistico per la decisione di vendita è un esempio dell'ancoraggio.\n\nGiudicare la probabilità di un evento basandosi sulla facilità con cui gli esempi vengono in mente è l'Euristica della Disponibilità.\n\nModificare sottile nell'ambiente decisionale che spinge le persone verso una scelta desiderabile senza limitare le loro opzioni è un Nudge (Spinta Gentile).\n\nAgile è una mentalità e un insieme di principi che privilegiano la flessibilità, la collaborazione con il cliente e la risposta al cambiamento, rispetto alla rigida pianificazione iniziale.\n\nI Cobots hanno come focus la flessibilità e l'interazione.\n\nIl meccanismo di Attenzione permette al modello di pesare l'importanza delle diverse parole nella sequenza di input quando elabora la parola successiva.\n\nLa pre-training è la fase iniziale in cui il modello impara la grammatica, la sintassi e la semantica su un corpus di testo molto ampio.",
+      "questions": [
+        "Qual è un esempio dell'ancoraggio in un contesto decisionale?",
+        "Come si definisce il Nudge (Spinta Gentile) nel processo decisionale?",
+        "In quale fase iniziale del training di un modello di linguaggio viene imparata la grammatica e la sintassi?"
+      ]
+    },
+    {
+      "doc_idx": 9,
+      "doc_title": "Doc_9",
+      "doc_content": "Rilasciare il nuovo modello solo a una piccola percentuale di utenti (Canary) prima di un rilascio completo, monitorando gli effetti collaterali, è un metodo chiamato Canary Release.\n\nUn farmaco descritto come 'efficace nel 90% dei casi' è percepito meglio di 'fallisce nel 10% dei casi'.\n\nIl problema comune nell'esperimento è l'interruzione troppo prematura dei test (peeking).\n\nIl problema comune nell'esperimento è la mancanza di un campione sufficiente (traffic).",
+      "questions": [
+        "Qual è il metodo chiamato Canary Release?",
+        "Perché un farmaco che fallisce in 10% dei casi può essere percepito più positivamente?",
+        "Quali sono i due problemi comuni nell'esperimento menzionati nel documento?"
+      ]
+    },
+    {
+      "doc_idx": 10,
+      "doc_title": "Doc_10",
+      "doc_content": "HR Analytics (People Analytics) è l'applicazione di metodologie statistiche e analitiche ai dati relativi al personale per ottimizzare le decisioni HR e aziendali.\n\nIl Workforce Planning utilizza questi dati per prevedere le esigenze future di personale e competenze.\n\nMetriche chiave per valutare l'efficacia delle politiche HR, dal reclutamento alla retention, sono indicate.\n\nEfficacia del Reclutamento è una metrica chiave per valutare l'efficacia delle politiche HR.\n\nSkill Gap Analysis ha lo scopo di identificare le lacune tra le competenze attuali disponibili e le competenze future necessarie.\n\nSkill Gap Analysis guida le decisioni di formazione (Up-skilling/Reskilling) o di reclutamento esterno.",
+      "questions": [
+        "Qual è il metodo utilizzato per prevedere le esigenze future di personale e competenze all'interno dell'azienda?",
+        "Cosa rappresentano le metriche chiave per valutare l'efficacia delle politiche HR?",
+        "Per quale scopo viene utilizzato il Skill Gap Analysis?"
+      ]
+    },
+    {
+      "doc_idx": 11,
+      "doc_title": "Doc_11",
+      "doc_content": "La raccolta di dati di localizzazione mobile (es. dai telefoni) solleva preoccupazioni sulla re-identificazione degli individui, anche quando i dati sono inizialmente anonimizzati.\n\nAggregazione spaziale (es. tassellazione esagonale) può essere utilizzata per mitigare le preoccupazioni sulla re-identificazione degli individui.\n\nL'accuratezza dei dati può essere compromessa da artefatti da movimento, scarsa aderenza o fattori ambientali.\n\nLa massiva raccolta di dati di localizzazione, energia e movimenti solleva seri rischi di sorveglianza e violazione della privacy.\n\nI dati devono riflettere la realtà (essere corretti) per essere accurate.\n\nLe allucinazioni sono l'output del modello che è fluente e plausibile, ma fattualmente incorretto o inventato.\n\nLe allucinazioni sono causate dal fatto che il modello genera risposte basate sulla probabilità statistica delle parole nel training set, non sulla verità oggettiva.\n\nRAG (Retrieval-Augmented Generation) è una tecnica per mitigare le allucinazioni e incorporare dati proprietari/reali.\n\nRAG prima interroga un database esterno e utilizza i documenti recuperati come contesto per ancorare la risposta ai fatti.",
+      "questions": [
+        "Quali tecniche possono essere utilizzate per mitigare le preoccupazioni sulla re-identificazione degli individui nella raccolta di dati di localizzazione mobile?",
+        "Come possono le allucinazioni essere causate nel processo di generazione di testi da parte di un modello?",
+        "Che cosa è RAG e come funziona per mitigare le allucinazioni?"
+      ]
+    },
+    {
+      "doc_idx": 12,
+      "doc_title": "Doc_12",
+      "doc_content": "Gli GEO offrono copertura costante di una regione.\n\nUna Ground Station è un antena terrestre che riceve i dati trasmessi dai satelliti (Downlink) quando questi sono nel campo visivo.\n\nI dati vettoriali rappresentano entità discrete tramite coordinate X, Y, Z (punti, linee e poligoni).\n\nI dati raster rappresentano la realtà come una griglia continua di celle/pixel.\n\nOgni cella dei dati raster contiene un valore (es. temperatura, elevazione, colore).\n\nLa Buffer Analysis crea un'area (buffer) attorno a un oggetto per definire una zona di influenza o protezione (es. raggio di 500m da una scuola).\n\nL'Overlay Analysis sovrappone due o più strati di dati spaziali (es. sovrapporre la mappa dei redditi con la mappa dei punti vendita) per identificare intersezioni.",
+      "questions": [
+        "Qual è la funzione di una Ground Station nel processo di comunicazione con i satelliti?",
+        "Come vengono rappresentati i dati vettoriali?",
+        "Cosa permette di fare l'Overlay Analysis tra strati di dati spaziali?"
+      ]
+    },
+    {
+      "doc_idx": 13,
+      "doc_title": "Doc_13",
+      "doc_content": "L'Analisi Qualitativa (Comportamentale) include i metodi delle mappe di calore (Heatmaps), registrazioni delle sessioni (Session Recordings) e sondaggi on-site.\n\nSorveglianza attiva (PMS - Post-Market Surveillance) e PMCF (Post-Market Clinical Follow-up) per monitorare i rischi nel tempo reale.\n\nFunzione di Monitoring e Log Management è la raccolta e l'analisi centralizzata dei log e delle metriche di performance in tempo reale (es. Prometeus, Grafana).\n\nObiettivo di Monitoring e Log Management è rilevare anomalie e problemi di sistema prima che l'utente finale ne sia impattato.\n\nTracciare la latenza, l'utilizzo delle risorse e la performance aziendale (es. tasso di frode rilevato) del modello in tempo reale è parte del monitoring della performance.\n\nLe piattaforme che tracciano gli eventi degli utenti e permettono l'analisi di funnel e la segmentazione in tempo reale sono chiamate Strumenti di Analisi Comportamentale.\n\nGli strumenti di terze parti come SEMrush e Ahrefs sono utilizzati per l'analisi della concorrenza, la ricerca di keyword e il monitoraggio del profilo di backlink.",
+      "questions": [
+        "Quali metodi sono inclusi nell'Analisi Qualitativa (Comportamentale)?",
+        "Che obiettivo ha la funzione di Monitoring e Log Management?",
+        "Quali piattaforme sono utilizzate per tracciare gli eventi degli utenti e analizzare funnelli in tempo reale?"
+      ]
+    },
+    {
+      "doc_idx": 14,
+      "doc_title": "Doc_14",
+      "doc_content": "La sua implementazione richiede la fusione di dati da sensori avanzati, intelligenza artificiale (AI) e connettività ad alta velocità.\n\nLe tecnologie di input che permettono al veicolo di 'vedere' e comprendere l'ambiente 3D sono chiamate sensoristica e fusion.\n\nTelecamere forniscono dati 2D per il riconoscimento e la classificazione degli oggetti.\n\nEdge Computing è necessario per l'elaborazione dei dati dei sensori.\n\nL'elaborazione dei dati dei sensori (decisiva per la sicurezza)",
+      "questions": [
+        "Quali tecnologie di input permettono al veicolo di 'vedere' e comprendere l'ambiente 3D?",
+        "Perché è necessario l'Edge Computing nell'elaborazione dei dati dei sensori?",
+        "Cosa fa la fusione di dati da sensori avanzati, intelligenza artificiale e connettività ad alta velocità?"
+      ]
+    },
+    {
+      "doc_idx": 15,
+      "doc_title": "Doc_15",
+      "doc_content": "Sensori di pressione e flusso monitorano la rete idrica in tempo reale.\n\nSensori di pressione e flusso riducono le perdite d'acqua nella rete idrica.\n\nL'uso del Digital Twin della rete idrica simula le condizioni operative e predice i punti critici di guasto.\n\nSensori di traffico e telecamere analizzano i flussi veicolari e pedonali in tempo reale.\n\nSensori di traffico e telecamere sono metodi per analizzare i flussi veicolari e pedonali in tempo reale.",
+      "questions": [
+        "Quali sensori vengono utilizzati per monitorare la rete idrica in tempo reale?",
+        "Come i sensori di pressione e flusso contribuiscono a ridurre le perdite d'acqua nella rete idrica?",
+        "Perché l'uso del Digital Twin della rete idrica è importante per la gestione idrica?"
+      ]
+    },
+    {
+      "doc_idx": 16,
+      "doc_title": "Doc_16",
+      "doc_content": "La cinematica diretta calcola la posizione dell'effettore finale dato i valori degli angoli dei giunti.\n\nLa cinematica inversa calcola gli angoli dei giunti necessari per posizionare l'effettore finale in un punto desiderato nello spazio di lavoro.\n\nLa funzione Pick and Place è una funzione di base del robot per prendere un oggetto da una posizione fissa e posizionarlo altrove.\n\nLa funzione Bin Picking è una funzione avanzata che utilizza la Visione 3D per identificare e prelevare oggetti disorganizzati all'interno di un contenitore.",
+      "questions": [
+        "Qual è la differenza tra la cinematica diretta e la cinematica inversa?",
+        "Come funziona la funzione Bin Picking del robot?",
+        "Per quale scopo viene utilizzata la funzione Pick and Place nel robot?"
+      ]
+    },
+    {
+      "doc_idx": 17,
+      "doc_title": "Doc_17",
+      "doc_content": "Space Tech si focalizza sullo sviluppo e l'applicazione di tecnologie spaziali per scopi commerciali e di difesa.\n\nI satelliti SAR (Radar ad Apertura Sintetica) utilizzano impulsi radar per generare immagini.\n\nI satelliti SAR possono 'vedere' attraverso nuvole e operare di notte.\n\nI satelliti SAR sono utilizzati per monitoraggio di ghiaccio, deformazioni terrestri e sorveglianza marittima.\n\nL'analisi dei dati spaziali è cruciale per la valutazione del rischio e del potenziale di investimento.\n\nI dati raster hanno applicazioni in immagini satellitari, foto aeree e Modelli di Elevazione Digitale (DEM).\n\nRadar è eccellente per misurare la velocità e la distanza in qualsiasi condizione atmosferica (pioggia, nebbia).",
+      "questions": [
+        "Quali tipi di satelliti utilizzano impulsi radar per generare immagini?",
+        "In quali condizioni atmosferiche è possibile utilizzare il radar per misurare la velocità e la distanza?",
+        "Quali sono gli scopi commerciali e di difesa su cui Space Tech si concentra?"
+      ]
+    },
+    {
+      "doc_idx": 18,
+      "doc_title": "Doc_18",
+      "doc_content": "La Manutenzione Predittiva (PdM) utilizza algoritmi di Machine Learning sui dati dei sensori (es. vibrazioni anomale) per stimare il TWA (Tempo di Guasto Atteso).\n\nLa Manutenzione Predittiva (PdM) riduce drasticamente i tempi di fermo macchina non pianificati (downtime).\n\nDeterioramento della performance del modello dovuto a cambiamenti nelle proprietà statistiche dei dati di input o output nel tempo è chiamato Model Drift (Deriva del Modello).\n\nData Drift (cambia la natura dei dati di input) e Concept Drift (cambia la relazione tra input e output) sono tipi di Model Drift.\n\nMeccanismi automatici di allerta e re-training continuo del modello sono metodi per mitigare il Model Drift.",
+      "questions": [
+        "Quali sono i tempi di fermo macchina non pianificati ridotti dalla Manutenzione Predittiva?",
+        "Cosa si intende per Model Drift in ambito di Manutenzione Predittiva?",
+        "Come si possono mitigare i problemi di Model Drift in una Manutenzione Predittiva?"
+      ]
+    },
+    {
+      "doc_idx": 19,
+      "doc_title": "Doc_19",
+      "doc_content": "Il Valore Medio dell'Ordine (AOV) è l'importo medio speso dal cliente per transazione.\n\nLa Formula per calcolare l'AOV è: AOV = Entrate Totali / Numero Totale di Ordini.\n\nL'obiettivo dell'AOV è incrementare la spesa per cliente tramite up-selling e cross-selling.\n\nIl Tasso di Abbandono Carrello è la percentuale di carrelli iniziati e non conclusi con un acquisto.\n\nLa disutilità generata da una perdita è psicologicamente circa il doppio dell'utilità generata da un guadagno equivalente.\n\nROAS (Return on Ad Spend) è il ricavo generato per ogni euro speso in pubblicità.\n\nLa formula per calcolare ROAS è: Ricavo / Spesa Pubblicitaria.\n\nROI (Return on Investment) è il profitto generato rispetto al costo totale dell'investimento (inclusi i costi operativi e il COGS).",
+      "questions": [
+        "Qual è la formula per calcolare l'AOV?",
+        "Perché l'obiettivo dell'AOV include l'up-selling e cross-selling?",
+        "Qual è la relazione psicologica tra la disutilità generata da una perdita e l'utilità generata da un guadagno equivalente?"
+      ]
+    },
+    {
+      "doc_idx": 20,
+      "doc_title": "Doc_20",
+      "doc_content": "Customer Churn è la percentuale di clienti persi in un dato periodo.\n\nRevenue Churn è la percentuale di ricavi ricorrenti persi in un dato periodo.\n\nRevenue Churn è più critico rispetto a Customer Churn.\n\nAnalisi Predittiva del Churn utilizza di Machine Learning per identificare i fattori che rendono un dipendente probabile all'abbandono.\n\nAnalisi Predittiva del Churn permette interventi mirati prima che il dipendente lasci.",
+      "questions": [
+        "Qual è la differenza tra Customer Churn e Revenue Churn?",
+        "Perché l'analisi predittiva del Churn è considerata più importante rispetto al semplice calcolo della Customer Churn?",
+        "Come l'Analisi Predittiva del Churn può aiutare nelle decisioni aziendali?"
+      ]
+    },
+    {
+      "doc_idx": 21,
+      "doc_title": "Doc_21",
+      "doc_content": "L'Ethical Hacking è una componente difensiva che utilizza le tattiche degli attaccanti (hacker) per identificare e correggere vulnerabilità.\n\nRansomware è un tipo di malware che crittografa i file della vittima, chiedendo un riscatto per la decrittazione.\n\nPhishing è una tattica di Social Engineering per indurre l'utente a rivelare credenziali o dati sensibili tramite email fraudolente.\n\nDDoS (Distributed Denial of Service) è una tattica per sovraccaricare un server con traffico falso per renderlo non disponibile agli utenti legittimi.\n\nPenetration Testing (PT) è una simulazione autorizzata di un attacco cyber contro un sistema informatico per identificare debolezze di sicurezza.\n\nOWASP Top 10 è una lista delle 10 vulnerabilità di sicurezza più critiche e diffuse nelle applicazioni web.\n\nOWASP Top 10 serve come standard di riferimento per sviluppatori e tester per garantire la sicurezza del codice.\n\nInjection è una delle vulnerabilità di OWASP Top 10.\n\nBroken Authentication è una delle vulnerabilità di OWASP Top 10.\n\nSensitive Data Exposure è una delle vulnerabilità di OWASP Top 10.\n\nAWS EC2 è un esempio di IaaS.\n\nGoogle Compute Engine è un esempio di IaaS.\n\nAWS Lambda è un esempio di PaaS.\n\nGoogle App Engine è un esempio di PaaS.\n\nGoogle Search Console (GSC) è un strumento ufficiale per monitorare le performance organiche, l'indicizzazione, la copertura e rilevare errori tecnici di scansione.",
+      "questions": [
+        "Quali sono le principali tecniche utilizzate nell'Ethical Hacking?",
+        "Qual è la differenza tra Ransomware e Phishing in termini di metodo d'attacco?",
+        "Quali sono esempi di servizi IaaS menzionati nel documento?"
+      ]
+    },
+    {
+      "doc_idx": 22,
+      "doc_title": "Doc_22",
+      "doc_content": "AML (Anti-Money Laundering) sono procedure per prevenire il riciclaggio di denaro e il finanziamento del terrorismo.\n\nAML è essenziale per qualsiasi istituto finanziario o Fintech.\n\nCHAdeMO è il standard comune in Asia.\n\nAumentare la liquidità degli asset, ridurre i costi legali e rendere l'investimento più accessibile a piccoli investitori (democratizzazione) sono vantaggi della tokenizzazione immobiliare.\n\nTokenomics è l'economia e il design dei token (offerta, distribuzione, utilità e meccanismi di inflazione/deflazione).\n\nTokenomics è cruciale per determinare la stabilità e il successo a lungo termine di una criptovaluta o di un progetto DeFi.",
+      "questions": [
+        "Quali sono gli scopi principali delle procedure AML per i finanziari?",
+        "Quali sono i vantaggi della tokenizzazione immobiliare per i piccoli investitori?",
+        "Perché la tokenomics è importante per la stabilità a lungo termine di una criptovaluta?"
+      ]
+    },
+    {
+      "doc_idx": 23,
+      "doc_title": "Doc_23",
+      "doc_content": "Il MDR ha sostituito le precedenti direttive.\n\nIl ciclo OMTM (One Metric That Matters) è un ciclo di sperimentazione.\n\nIl ciclo OMTM identifica un'unica metrica, focalizzata e di alto impatto, su cui il team si concentra per un dato periodo.\n\nIl ciclo OMTM allinea il team e semplifica la prioritizzazione delle attività.\n\n*MDM (Master Data Management)** è la gestione centralizzata dei dati anagrafici fondamentali.\n\n*MDM** ha come scopo la creazione di una **unica versione della verità** per le entità chiave, eliminando le incongruenze tra i sistemi.",
+      "questions": [
+        "Qual è lo scopo dell'MDM?",
+        "Come l'OMTM allinea il team?",
+        "Qual è l'unico elemento su cui si concentra il ciclo OMTM?"
+      ]
+    },
+    {
+      "doc_idx": 24,
+      "doc_title": "Doc_24",
+      "doc_content": "Il settore MedTech è strettamente vincolato da rigide normative di sicurezza.\n\nI dispositivi medici sono classificati in base al rischio potenziale per la salute.\n\nLa classe di rischio di un dispositivo determina la complessità del processo di certificazione.\n\nLa classe di rischio di un dispositivo determina i requisiti di sorveglianza post-vendita.\n\nI dispositivi medici vengono classificati dalla Classe I, basso rischio, alla Classe III, alto rischio/invasivo.\n\nIl MDR (Medical Device Regulation) è un regolamento UE 2017/745.\n\nIl MDR richiede una documentazione clinica più rigorosa.\n\nIl MDR richiede la tracciabilità univoca di ogni dispositivo tramite il sistema UDI.\n\nInteroperabilità (HL7) garantisce che i dati generati dai dispositivi possano essere scambiati e integrati in modo standardizzato con i sistemi EHR/EMR.\n\nI dispositivi medici connessi (es. pompe di infusione, pacemaker) sono vulnerabili agli attacchi.\n\nI dispositivi medici connessi possono avere il funzionamento alterato o i dati del paziente rubati.\n\nI dispositivi classificati come 'Wellness' non sono destinati alla diagnosi o al trattamento di malattie.\n\nI dispositivi 'Wellness' richiedono un livello minore di accuratezza rispetto ai dispositivi 'Medico'.\n\nI dispositivi 'Medico' richiedono l'approvazione delle agenzie regolatorie per l'uso clinico.\n\nAlgoritmi avanzati di filtraggio e calibrazione specifici per l'utente possono garantire la validità clinica dei dati RPM.\n\nI dati RPM devono essere integrabili nei sistemi EHR/EMR esistenti per essere utili al medico curante.\n\nLo scambio strutturato dei dati clinici richiede l'utilizzo di standard come FHIR.",
+      "questions": [
+        "Quali sono i fattori che determinano la complessità del processo di certificazione di un dispositivo medico?",
+        "Quali sono i requisiti di sorveglianza post-vendita per i dispositivi medici in base alla loro classe di rischio?",
+        "Perché i dispositivi medici connessi come pompe di infusione o pacemaker sono considerati vulnerabili agli attacchi?"
+      ]
+    },
+    {
+      "doc_idx": 25,
+      "doc_title": "Doc_25",
+      "doc_content": "La Bioinformatica è l'intersezione tra biologia, informatica e statistica.\n\nLa Bioinformatica è fondamentale per gestire e analizzare l'enorme volume di dati generati dal sequenziamento e dalle indagini molecolari.\n\nLa Bioinformatica è cruciale per la scoperta di farmaci e la medicina personalizzata.\n\nComprendere le differenze nelle tecnologie di sequenziamento è vitale per la qualità dei dati.\n\nTracciare i metadati dell'esperimento (iperparametri, set di dati usati, performance) è cruciale per la riproducibilità.\n\nLa tecniche per la misurazione statistica e la raccolta di dati sono chiamate Analisi e Strumenti.\n\nLa **Data Lineage** documenta il ciclo di vita completo del dato, includendo provenienza, trasformazioni subite e utilizzo finale.\n\nI **Metadati** descrivono i dati e sono essenziali per l'uso (es. Data Catalog).",
+      "questions": [
+        "Quali aspetti della bioinformatica sono cruciali per la scoperta di farmaci e la medicina personalizzata?",
+        "Perché è importante comprendere le differenze nelle tecnologie di sequenziamento in bioinformatica?",
+        "Quali elementi costituiscono la Data Lineage secondo il documento?"
+      ]
+    },
+    {
+      "doc_idx": 26,
+      "doc_title": "Doc_26",
+      "doc_content": "Letture lunghe sono cruciali per l'assemblaggio del genoma e regioni ripetitive.\n\nIl flusso di lavoro per convertire le letture grezze in insight biologici è chiamato pipeline di analisi standard.\n\nLa mappatura delle letture al genoma di riferimento è chiamata allineamento nella pipeline di analisi standard.\n\nConteggio delle letture per ciascun gene o trascritto è chiamato quantificazione nella pipeline di analisi standard.\n\nIdentificazione dei geni espressi in modo diverso tra campioni è chiamata analisi differenziale nella pipeline di analisi standard.\n\nGATK (Genome Analysis Toolkit) è essenziale per l'identificazione delle mutazioni.\n\nNCBI Gene fornisce informazioni genomiche.",
+      "questions": [
+        "Qual è il termine utilizzato nella pipeline di analisi standard per descrivere l'assemblaggio del genoma e regioni ripetitive?",
+        "Cosa si intende per quantificazione nella pipeline di analisi standard?",
+        "Qual è il tool utilizzato nell'identificazione delle mutazioni nella pipeline di analisi standard?"
+      ]
+    },
+    {
+      "doc_idx": 27,
+      "doc_title": "Doc_27",
+      "doc_content": "Fintech si riferisce all'uso di tecnologie innovative per migliorare e automatizzare la fornitura e l'utilizzo dei servizi finanziari.\n\nMedTech si riferisce all'applicazione della tecnologia per migliorare la diagnosi, il monitoraggio e il trattamento delle condizioni mediche.\n\nIl settore MedTech è guidato dall'innovazione.\n\nDigital Therapeutics (DTx) sono software di grado medico che erogano interventi terapeutici diretti al paziente.",
+      "questions": [
+        "Quali sono i principali settori in cui vengono applicate le tecnologie innovative secondo il documento?",
+        "Come si definiscono le Digital Therapeutics (DTx) according al testo?",
+        "Perché il settore MedTech è guidato dall'innovazione?"
+      ]
+    },
+    {
+      "doc_idx": 28,
+      "doc_title": "Doc_28",
+      "doc_content": "La gestione dell'autonomia e dell'infrastruttura di ricarica sono i nodi cruciali del settore.\n\nBMS (Battery Management System) è un sistema elettronico che monitora e gestisce l'intero pacco batteria (cella per cella).\n\nIl BMS ha l'obiettivo di massimizzare l'autonomia.\n\nIl BMS ha l'obiettivo di prolungare la vita utile (cicli di ricarica).\n\nIl BMS ha l'obiettivo di prevenire danni causati da sovraccarico o surriscaldamento.",
+      "questions": [
+        "Quali sono gli obiettivi principali del BMS?",
+        "Come il BMS contribuisce a prolungare la vita utile delle batterie?",
+        "Quali tipi di danni il BMS cerca di prevenire?"
+      ]
+    },
+    {
+      "doc_idx": 29,
+      "doc_title": "Doc_29",
+      "doc_content": "AC (Corrente Alternata - Lenta/Normale) è un tipo di ricarica domestica o colonnine pubbliche standard (fino a 22 kW).\n\nAC (Corrente Alternata - Lenta/Normale) richiede che il caricatore sia integrato nell'auto.\n\nDC (Corrente Continua - Veloce/Fast Charging) è un tipo di ricarica a stazioni ad alta potenza (dai 50 kW in su) per la ricarica rapida lungo le autostrade.\n\nDC (Corrente Continua - Veloce/Fast Charging) richiede infrastrutture esterne complesse.\n\nCCS (Combined Charging System) è il standard dominante in Europa e Nord America.\n\nRange Anxiety (Ansia da Autonomia) è la preoccupazione che la batteria del veicolo elettrico non abbia carica sufficiente per raggiungere la destinazione o la prossima stazione di ricarica.\n\nLa mitigazione dell'ansia da autonomia include miglioramento della densità energetica delle batterie, pianificazione predittiva dei percorsi e aumento della densità delle stazioni di ricarica rapida.\n\nL'ECG fornisce la traccia elettrica.\n\nProof-of-Work (PoW) ha come svantaggio elevato consumo energetico.\n\nProof-of-Stake (PoS) offre efficienza energetica superiore e maggiore scalabilità.\n\nSistemi di accumulo di energia su larga scala possono immagazzinare l'eccesso di produzione.\n\nBESS (Battery Energy Storage Systems) sono sistemi di accumulo di energia su larga scala.\n\nStrategie di Demand Response modificano il consumo di elettricità dei clienti finali.\n\nDemand Response modifica il consumo di elettricità in risposta ai segnali sui prezzi o alle condizioni della rete.\n\nDemand Response riduce la necessità di attivare centrali di picco.",
+      "questions": [
+        "Quali sono i requisiti per utilizzare AC (Corrente Alternata - Lenta/Normale)?",
+        "Quali sono le caratteristiche principali di DC (Corrente Continua - Veloce/Fast Charging)?",
+        "Come funziona la mitigazione dell'ansia da autonomia per i veicoli elettrici?"
+      ]
+    },
+    {
+      "doc_idx": 30,
+      "doc_title": "Doc_30",
+      "doc_content": "Metodi di coltivazione fuori suolo eliminano la necessità di terreno per la coltivazione.\n\nI sistemi robotici per semina, trapianto e raccolta riducono il lavoro manuale.\n\nL'uso di droni (UAV) e immagini ad alta risoluzione per condurre ispezioni remote e valutazioni strutturali riduce i tempi e i costi delle ispezioni fisiche preliminari.\n\nL'uso di droni (UAV) e immagini ad alta risoluzione per condurre ispezioni remote e valutazioni strutturali riduce i tempi delle ispezioni fisiche preliminari.\n\nL'uso di droni (UAV) e immagini ad alta risoluzione per condurre ispezioni remote e valutazioni strutturali riduce i costi delle ispezioni fisiche preliminari.\n\nRegolazione automatizzata dei semafori, gestione delle corsie reversibili e indirizzamento del traffico sono azioni per prevenire la congestione.\n\nLa gestione dinamica del traffico è un metodo per prevenire la congestione.\n\nIl modello urbanistico Città a 15 Minuti mira a garantire che la maggior parte dei servizi essenziali sia raggiungibile a piedi o in bicicletta entro 15 minuti.\n\nIl Città a 15 Minuti mira a ridurre la dipendenza dai veicoli privati.\n\nIl Città a 15 Minuti mira a promuovere la sostenibilità.\n\nIl Città a 15 Minuti mira a migliorare la qualità della vita.",
+      "questions": [
+        "Quali metodi di coltivazione fuori suolo possono eliminare la necessità di terreno per la coltivazione?",
+        "Come riducono i sistemi robotici il lavoro manuale nelle operazioni agricole?",
+        "Perché l'uso di droni e immagini ad alta risoluzione riduce i tempi e i costi delle ispezioni preliminari?"
+      ]
+    },
+    {
+      "doc_idx": 31,
+      "doc_title": "Doc_31",
+      "doc_content": "L'idroponica è un metodo di coltivazione fuori suolo in cui le radici sono immerse in una soluzione acquosa ricca di nutrienti minerali.\n\nL'aeroponica è un metodo di coltivazione fuori suolo in cui le radici sono sospese in aria e irrorate periodicamente con una nebbia finissima di acqua e nutrienti.\n\nL'aeroponica ha una massima efficienza idrica e maggiore ossigenazione delle radici, accelerando la crescita.\n\nL'acquaponica è un sistema simbiotico che combina l'acquacoltura con l'idroponica.\n\nL'acquaponica fornisce nutrienti per le piante attraverso i rifiuti dei pesci.\n\nL'acquaponica è un sistema di produzione alimentare circolare e a basso impatto.",
+      "questions": [
+        "Qual è il metodo di coltivazione fuori suolo utilizzato nell'idroponica?",
+        "Perché l'aeroponica accelerata la crescita delle piante?",
+        "Come funziona l'acquaponica in termini di nutrizione delle piante?"
+      ]
+    },
+    {
+      "doc_idx": 32,
+      "doc_title": "Doc_32",
+      "doc_content": "I LED sono essenziali per il Vertical Farming in quanto possono essere regolati in intensità e nello spettro per ottimizzare la fotosintesi e la morfologia specifica di ogni pianta.\n\nL'NDVI (Normalized Difference Vegetation Index) si basa sulla differenza tra la riflettanza nel Vicino Infrarosso (NIR) e la luce Rossa (Red).\n\nL'NDVI misura la salute e la densità della vegetazione.\n\nUn valore alto di NDVI indica che la vegetazione è sana e densa.\n\nL'Indice di Vegetazione della Differenza Normalizzata (NDVI) misura la salute della vegetazione analizzando la luce riflessa (Infrarosso vs. Rosso).\n\nL'Indice NDVI ha applicazioni nell'Agricoltura di precisione, nel monitoraggio delle foreste e nella valutazione dello stress delle colture.",
+      "questions": [
+        "Quali sono le caratteristiche dei LED utilizzati nel Vertical Farming?",
+        "Che informazioni fornisce l'NDVI riguardo alla vegetazione?",
+        "In quali campi può essere utilizzato l'Indice di Vegetazione della Differenza Normalizzata (NDVI)?"
+      ]
+    },
+    {
+      "doc_idx": 33,
+      "doc_title": "Doc_33",
+      "doc_content": "La Guida Autonoma (AD - Automated Driving) si riferisce all'uso di sistemi computerizzati per navigare e operare veicoli senza input umano continuo.\n\nIl sistema di classificazione standard (SAE J3016) definisce la responsabilità del conducente.\n\nIl Livello 2 (Parziale) del sistema di classificazione standard (SAE J3016) è definito come l'auto che gestisce sterzo e accelerazione/frenata.\n\nL'uomo deve tenere le mani sul volante e è responsabile del monitoraggio dell'ambiente circostante nel Livello 2 (Parziale).\n\nUn esempio di Livello 2 (Parziale) è l'Adaptive Cruise Control avanzato.\n\nIl Livello 3 (Condizionale) del sistema di classificazione standard (SAE J3016) è definito come l'auto che gestisce tutte le funzioni in determinate condizioni.\n\nL'uomo può distogliere lo sguardo, ma deve essere pronto a riprendere il controllo (take-over) su richiesta del sistema nel Livello 3 (Condizionale).\n\nIl sistema è responsabile durante l'operazione, l'uomo durante il 'take-over' nel Livello 3 (Condizionale).\n\nIl Livello 4 (Alta) del sistema di classificazione standard (SAE J3016) è definito come completamente autonomo in specifici domini operativi.\n\nIl Livello 5 (Totale) del sistema di classificazione standard (SAE J3016) è definito come completamente autonomo in ogni condizione e contesto.\n\nLa rilevazione delle cadute è fondamentale per gli anziani.\n\nIl Standard ISO/TS 15066 definisce i requisiti di sicurezza per la collaborazione tra robot e operatori umani.\n\nIl Standard ISO/TS 15066 ha come requisito chiave i limiti di forza e velocità del robot in base all'area di contatto del corpo umano.",
+      "questions": [
+        "Quali sono le responsabilità del conducente in un veicolo al Livello 2 (Parziale) according to SAE J3016?",
+        "Come si definisce il Livello 3 (Condizionale) del sistema di classificazione standard SAE J3016?",
+        "Quali sono le caratteristiche principali del Livello 4 (Alta) del sistema di classificazione standard SAE J3016?"
+      ]
+    },
+    {
+      "doc_idx": 34,
+      "doc_title": "Doc_34",
+      "doc_content": "Un'architettura multi-utenza (multi-tenancy) è un tipo di architettura in cui una singola istanza del software serve più clienti (tenant).\n\nUn'architettura multi-utenza massimizza l'efficienza in termini di costi e manutenzione (un unico aggiornamento per tutti).\n\nUna grande applicazione (monolite) può essere scomposta in servizi indipendenti e più piccoli chiamati microservizi.\n\nLa PropTech integra strumenti digitali, Big Data e IoT per modernizzare la progettazione, la costruzione, l'acquisto, la vendita e la gestione degli asset immobiliari.\n\nUna Piattaforma di Dati Urbana (UDP) è un hub centrale che aggrega dati da tutte le fonti IoT, amministrative e dei sensori.\n\nUna Piattaforma di Dati Urbana necessita di standard aperti e protocolli di interoperabilità (APIs) per consentire la condivisione tra i diversi dipartimenti.",
+      "questions": [
+        "Quali sono i vantaggi di un'architettura multi-utenza in termini di costi e manutenzione?",
+        "Come una grande applicazione monolite può essere trasformata in microservizi indipendenti?",
+        "Perché una Piattaforma di Dati Urbana richiede standard aperti e protocolli di interoperabilità?"
+      ]
+    },
+    {
+      "doc_idx": 35,
+      "doc_title": "Doc_35",
+      "doc_content": "Possibilità di aumentare o diminuire istantaneamente la potenza di calcolo è un vantaggio del cloud computing.\n\nPagamento solo per le risorse utilizzate (pay-as-you-go) è un vantaggio del cloud computing.\n\nEvitare grandi investimenti iniziali è un vantaggio del cloud computing.\n\nIl Cloud Computing è la fornitura on-demand di risorse IT (calcolo, storage, database) tramite internet con un modello pay-as-you-go.\n\nIl volume massiccio di dati richiede larghezza di banda elevata e infrastrutture di cloud computing specializzate.",
+      "questions": [
+        "Quali vantaggi ha il cloud computing rispetto alle altre soluzioni?",
+        "Che cosa significa \"pay-as-you-go\" nel contesto del cloud computing?",
+        "Perché il volume massiccio di dati richiede infrastrutture di cloud computing specializzate?"
+      ]
+    },
+    {
+      "doc_idx": 36,
+      "doc_title": "Doc_36",
+      "doc_content": "La moderna architettura **Data Lakehouse** combina la scalabilità e la flessibilità dei Data Lake con la struttura e l'affidabilità dei Data Warehouse.\n\nI **Data Warehouse (DW)** hanno una struttura basata su dati altamente strutturati e modellati (es. Star Schema).\n\nI **Data Warehouse (DW)** sono ottimi per il reporting storico e l'BI.\n\nI **Data Warehouse (DW)** presentano scarsa flessibilità per dati non strutturati (es. log, video).\n\nI **Data Lakehouse** uniscono la scalabilità del Data Lake (per dati non strutturati) con la struttura (schema on read/enforcement) e la qualità del Data Warehouse.\n\nI **Data Lakehouse** supportano sia la BI tradizionale che i carichi di lavoro avanzati di Machine Learning.",
+      "questions": [
+        "Quali tipi di dati gestisce meglio un Data Warehouse?",
+        "Come si differenziano i Data Warehouse dai Data Lakehouse in termini di flessibilità?",
+        "In cosa consiste l'unione tra Data Lake e Data Warehouse nei Data Lakehouse?"
+      ]
+    },
+    {
+      "doc_idx": 37,
+      "doc_title": "Doc_37",
+      "doc_content": "La tecnologia Docker/Kubernetes impacchetta l'applicazione e tutte le sue dipendenze, garantendo l'esecuzione uniforme in qualsiasi ambiente cloud.\n\nLa tecnologia Docker/Kubernetes è essenziale per la scalabilità orizzontale.\n\nDocker è la tecnologia che impacchetta l'applicazione e le sue dipendenze per garantire l'esecuzione uniforme tra gli ambienti Dev, Test e Prod.\n\nKubernetes è la piattaforma di orchestrazione che automatizza l'implementazione, la scalabilità e la gestione dei container (assicurando che i servizi siano sempre attivi).",
+      "questions": [
+        "Quali sono le tecnologie utilizzate per impacchettare l'applicazione e garantire l'esecuzione uniforme in qualsiasi ambiente?",
+        "Perché Kubernetes è importante per la scalabilità orizzontale delle applicazioni?",
+        "Qual è la funzione principale di Docker nell'ambito della tecnologia Docker/Kubernetes?"
+      ]
+    },
+    {
+      "doc_idx": 38,
+      "doc_title": "Doc_38",
+      "doc_content": "Il pilastro della Smart Factory è la raccolta e l'elaborazione dei dati in tempo reale.\n\nPer automatizzare le clausole chiavi di contratti di affitto o compravendita (es. rilascio automatico del deposito a garanzia al verificarsi di determinate condizioni), vengono utilizzati gli smart contracts.\n\nRiduzione del rischio di controversie e velocizzazione del closing sono benefici dell'uso degli smart contracts.\n\nSmart Contracts (Contratti Intelligenti) sono codici auto-eseguibili che implementano gli accordi tra le parti.\n\nSmart Contracts (Contratti Intelligenti) gestiscono fondi e transazioni senza intermediari (trustless).\n\nSmart Contracts (Contratti Intelligenti) possono avere vulnerabilità del codice e bug che possono portare a perdite finanziarie (es. exploit).\n\nMisuratori intelligenti registrano il consumo di energia quasi in tempo reale.\n\nMisuratori intelligenti comunicano i dati alla compagnia.\n\nMisuratori intelligenti consentono la fatturazione dinamica basata sul tempo di utilizzo.",
+      "questions": [
+        "Quali sono i benefici dell'uso degli smart contracts in una Smart Factory?",
+        "Come funzionano i misuratori intelligenti in un contesto di Smart Factory?",
+        "Quali problemi possono presentarsi con gli smart contracts?"
+      ]
+    },
+    {
+      "doc_idx": 39,
+      "doc_title": "Doc_39",
+      "doc_content": "IoT Industriale (IIoT) è una rete di sensori, attuatori e software connessi alle macchine fisiche (Operational Technology - OT).\n\nLo scopo dell'IoT Industriale è monitorare le prestazioni (temperatura, vibrazioni, consumo energetico) per ottimizzare la produzione e prevedere guasti.\n\nIT (Information Technology) si occupa di dati aziendali, server, software gestionali (es. ERP).\n\nOT (Operational Technology) si occupa dei sistemi che controllano i processi fisici (es. PLC, SCADA).\n\nOT (Operational Technology) ha come focus la disponibilità e il tempo reale.\n\nERP (Enterprise Resource Planning) funge da hub centrale che integra i dati OT (produzione) con i dati IT (ordini, scorte, contabilità) per decisioni strategiche a livello aziendale.\n\nDevOps è un insieme di pratiche culturali, filosofiche e strumenti che mirano ad automatizzare e integrare i processi tra i team di sviluppo software (Dev) e i team operativi (Ops).\n\nL'obiettivo primario di DevOps è ridurre il Time-to-Market e migliorare l'affidabilità del software.\n\nCiclo di Feedback è il meccanismo di stabilire rapidi meccanismi per raccogliere feedback da Ops e Utenti e integrarli nelle fasi iniziali di Dev.",
+      "questions": [
+        "Quali sono gli aspetti principali su cui si concentra l'Operational Technology (OT) nell'IoT Industriale?",
+        "Come l'ERP integra i dati provenienti dallo Operational Technology (OT) con quelli dell'Information Technology (IT)?",
+        "Qual è l'obiettivo primario del metodo DevOps?"
+      ]
+    },
+    {
+      "doc_idx": 40,
+      "doc_title": "Doc_40",
+      "doc_content": "Protocollo MQTT è un protocollo di messaggistica leggero (IoT) ideale per la trasmissione di piccole quantità di dati da dispositivi a basso consumo energetico (sensori) a un server centrale (Broker).\n\nProtocollo MQTT offre efficienza della banda e affidabilità anche su reti instabili.\n\nLa Disponibilità assicura che gli utenti autorizzati possano accedere al sistema e alle risorse quando ne hanno bisogno.",
+      "questions": [
+        "Quali sono i principali vantaggi del Protocollo MQTT su reti instabili?",
+        "Per quali tipi di dispositivi è ideale utilizzare il Protocollo MQTT?",
+        "Che cosa garantisce la disponibilità del Protocollo MQTT agli utenti?"
+      ]
+    },
+    {
+      "doc_idx": 41,
+      "doc_title": "Doc_41",
+      "doc_content": "Una causa comune del Tasso di Abbandono Carrello sono i costi imprevisti (spedizione, tasse).\n\nUna causa comune del Tasso di Abbandono Carrello è un processo di checkout troppo lungo.\n\nLa Finanza Comportamentale studia come la psicologia umana, i bias cognitivi e le emozioni influenzano le decisioni finanziarie ed economiche.\n\nLa Finanza Comportamentale sfida l'ipotesi dell'Agente Razionale (*Homo Economicus*).\n\nLa Finanza Comportamentale aiuta a spiegare le anomalie e le inefficienze dei mercati.\n\nTeoria del Prospetto (Prospect Theory) descrive come le persone valutano le perdite e i guadagni (prospetti) in modo asimmetrico e non sempre razionale.\n\nAvversione alla Perdita (Loss Aversion) è un principio chiave della Teoria del Prospetto.\n\nLe decisioni economiche in condizioni di incertezza sono spiegate dalle basi della Teoria del Prospetto.",
+      "questions": [
+        "Quali sono le cause comuni del Tasso di Abbandono Carrello?",
+        "Come la Finanza Comportamentale sfida l'ipotesi dell'Agente Razionale?",
+        "Qual è un principio chiave della Teoria del Prospetto?"
+      ]
+    },
+    {
+      "doc_idx": 42,
+      "doc_title": "Doc_42",
+      "doc_content": "Per raggiungere la validità statistica nell'A/B Testing, la Significatività deve essere almeno ≥ 95%.\n\nPer raggiungere la validità statistica nell'A/B Testing, la durata deve essere almeno un ciclo di traffico settimanale (7 giorni).\n\nIl framework per classificare le idee di esperimento è il ICE Score.\n\nIl criterio **I**mpatto del ICE Score misura l'impatto dell'idea di esperimento.\n\nIl criterio **C**onfidenza del ICE Score misura la fiducia nella riuscita dell'idea di esperimento.\n\nIl criterio **E**ase del ICE Score misura la facilità di implementazione dell'idea di esperimento.\n\nLa validità statistica dell'esperimento è garantita dalla significatività del risultato (solitamente p-value < 0.05, o confidenza > 95%).",
+      "questions": [
+        "Quali sono i requisiti minimi per raggiungere la validità statistica nell'A/B Testing?",
+        "Quali sono i tre criteri del ICE Score utilizzati per classificare le idee di esperimento?",
+        "Cosa misura il criterio E ease nel framework ICE Score?"
+      ]
+    },
+    {
+      "doc_idx": 43,
+      "doc_title": "Doc_43",
+      "doc_content": "Il Performance Marketing si basa su risultati misurabili come click, lead e vendite e utilizza principalmente canali a pagamento per raggiungere obiettivi di business specifici.\n\nL'efficacia del Performance Marketing è misurata dal ROI e dai costi di acquisizione.\n\nSocial Media Advertising offre un'elevata capacità di targeting basata su dati demografici, interessi e comportamenti.\n\nLa capacità di targeting elevata in Social Media Advertising è fondamentale per la fase di Awareness e Considerazione.",
+      "questions": [
+        "Quali sono i principali canali utilizzati nel Performance Marketing?",
+        "Come viene misurata l'efficacia del Performance Marketing?",
+        "Per quale fase del funzionamento di un prodotto o servizio è fondamentale la capacità di targeting elevata offerta dai Social Media Advertising?"
+      ]
+    },
+    {
+      "doc_idx": 44,
+      "doc_title": "Doc_44",
+      "doc_content": "La SEO (Search Engine Optimization) è l'insieme delle pratiche volte a migliorare il posizionamento organico (non a pagamento) di un sito web sui motori di ricerca.\n\nL'obiettivo della SEO è generare traffico qualificato.\n\nLa strategia della SEO è sempre più centrata sull'utente e sulla sua intenzione (Intent).\n\nLe tre aree fondamentali per un posizionamento efficace sono la SEO Tecnica, la SEO On-Page e Contenuto, e la SEO Off-Page (Link Building).\n\nIl scopo della SEO Tecnica è garantire che il sito sia correttamente scansionabile (crawlable) e indicizzabile (indexable) dai motori di ricerca.\n\nGli elementi della SEO Tecnica includono la velocità del sito (Core Web Vitals), la struttura URL, i sitemaps, e l'uso del protocollo HTTPS.\n\nIl scopo della SEO On-Page e Contenuto è ottimizzare il contenuto e la sua formattazione per targettizzare le keyword e l'intent dell'utente.\n\nGli elementi della SEO On-Page e Contenuto includono i tag Title, meta description, struttura Hx (titoli), e la qualità/originalità del contenuto.\n\nIl scopo della SEO Off-Page (Link Building) è aumentare l'autorità e l'affidabilità del dominio (Domain Authority).\n\nGli elementi della SEO Off-Page includono i backlinks (collegamenti da altri siti autorevoli) e le menzioni di marca (brand mentions).",
+      "questions": [
+        "Quali sono le tre aree fondamentali per un posizionamento efficace in SEO?",
+        "Qual è lo scopo della SEO Tecnica e quali sono gli elementi che la compongono?",
+        "Come viene definito l'autorità del dominio in SEO Off-Page e quali sono gli elementi che la compongono?"
+      ]
+    },
+    {
+      "doc_idx": 45,
+      "doc_title": "Doc_45",
+      "doc_content": "L'obiettivo dell'Analisi Qualitativa (Comportamentale) è comprendere il perché gli utenti si comportano in un certo modo (non solo cosa fanno).\n\nL'obiettivo dell'User Intent (Intenzione Utente) è comprendere l'obiettivo principale che l'utente aveva in mente quando ha digitato la query di ricerca.\n\nI tipi comuni di User Intent includono l'informativo (voglio sapere), navigazionale (voglio andare), transazionale (voglio comprare), e commerciale (voglio confrontare).",
+      "questions": [
+        "Quali sono i tipi comuni di User Intent menzionati nel documento?",
+        "Cosa distingue l'Analisi Qualitativa Comportamentale dall'User Intent?",
+        "Perché l'User Intent è importante per comprendere l'interazione dell'utente con il sito web?"
+      ]
+    },
+    {
+      "doc_idx": 46,
+      "doc_title": "Doc_46",
+      "doc_content": "Conformità Critica richiede il consenso esplicito e l'anonymizzazione/pseudonimizzazione per l'analisi di gruppo dei dati personali (performance, salute) in conformità con la GDPR.\n\nGaranzia di Trasparenza sull'uso dei dati e limitazione della conservazione sono principi di conformità con la GDPR.\n\nChiare policy di Data Governance (GDPR) possono mitigare i rischi di violazione della privacy.\n\nLa **Data Governance** è l'insieme di regole e responsabilità per gestire i dati come un asset strategico, garantendone qualità, sicurezza e conformità.\n\nDefinire la proprietà e la responsabilità dei dati è uno dei ruoli e obiettivi della Data Governance.\n\nIl **Data Owner** ha le responsabilità legale e strategica del dato e detiene l'autorità decisionale.\n\nIl **Data Steward** è responsabile dell'implementazione pratica delle policy e della verifica della qualità giornaliera, fungendo da ponte tra Business e IT.\n\nIl **Data Custodian** è responsabile della gestione tecnica e della manutenzione dell'infrastruttura dati.\n\nLa **Data Lineage** è cruciale per la conformità (es. GDPR).\n\nLa governance degli LLM richiede il fine-tuning con dati controllati.\n\nLa governance degli LLM richiede l'applicazione di filtri di sicurezza (Guardrails) nell'output.",
+      "questions": [
+        "Quali principi garantiscono la conformità con la GDPR secondo il documento?",
+        "Chi è il Data Owner e quali sono le sue responsabilità?",
+        "Come definisce il documento la Data Lineage e perché è cruciale per la conformità?"
+      ]
+    },
+    {
+      "doc_idx": 47,
+      "doc_title": "Doc_47",
+      "doc_content": "La Cybersecurity è l'insieme delle strategie, pratiche e tecnologie per proteggere sistemi, reti e programmi da attacchi digitali.\n\nApplicazione della Cybersecurity By Design integra la sicurezza fin dalla fase di progettazione.\n\nGestione continua delle patch per mitigare i rischi cybersecurity.\n\nLa rete Smart Grid è un bersaglio critico per attacchi cyber.\n\nLa segmentazione della rete e la strong authentication per i dispositivi IoT di controllo mitigano i rischi cyber.",
+      "questions": [
+        "Quali sono le principali strategie per proteggere sistemi, reti e programmi da attacchi digitali?",
+        "Che cosa significa applicare la Cybersecurity By Design?",
+        "Come si possono mitigare i rischi cybersecurity attraverso la segmentazione della rete e la strong authentication?"
+      ]
+    },
+    {
+      "doc_idx": 48,
+      "doc_title": "Doc_48",
+      "doc_content": "IT (Information Technology) ha come focus la riservatezza e l'integrità dei dati.\n\nLa Confidenzialità protegge i dati da accessi non autorizzati.\n\nCrittografia è un metodo per proteggere i dati da accessi non autorizzati.\n\nLa Privacy Differenziale può essere utilizzata per mitigare le preoccupazioni sulla re-identificazione degli individui.\n\nLa crittografia End-to-End e controlli di accesso rigorosi sono richiesti per la conformità.\n\nTecniche di anonimizzazione robuste come Tassellazione Esagonale e Privacy Differenziale possono mitigare i rischi di sorveglianza.",
+      "questions": [
+        "Quali tecniche possono essere utilizzate per mitigare le preoccupazioni sulla re-identificazione degli individui?",
+        "Perché la crittografia end-to-end e controlli di accesso rigorosi sono richiesti per la conformità in IT?",
+        "Cosa è la privacy differenziale e come viene utilizzata in IT?"
+      ]
+    },
+    {
+      "doc_idx": 49,
+      "doc_title": "Doc_49",
+      "doc_content": "Un Digital Twin (Gemello Digitale) è una replica virtuale (modello software) di un asset fisico (macchina, linea di produzione o intera fabbrica) aggiornata con dati in tempo reale.\n\nUn Digital Twin consente di eseguire simulazioni (es. testare modifiche ai processi o nuovi prodotti) senza influenzare la produzione reale.\n\nUna replica virtuale dinamica di un edificio, alimentata da sensori IoT (Building Management System - BMS), è definita come Digital Twin dell'edificio.\n\nLa Digital Twin dell'edificio è utilizzata per ottimizzare i consumi energetici.\n\nLa Digital Twin dell'edificio è utilizzata per prevedere i costi di manutenzione predittiva.\n\nLa Digital Twin dell'edificio è utilizzata per simulare ristrutturazioni (BIM - Building Information Modeling).",
+      "questions": [
+        "Quali tipi di simulazioni possono essere eseguite tramite un Digital Twin?",
+        "Come la Digital Twin dell'edificio aiuta a prevedere i costi di manutenzione?",
+        "Per quale scopo viene utilizzata la Digital Twin dell'edificio per simulare ristrutturazioni?"
+      ]
+    },
+    {
+      "doc_idx": 50,
+      "doc_title": "Doc_50",
+      "doc_content": "Smart Grid è un sistema di gestione dell'energia bidirezionale (consumo e produzione).\n\nSmart Grid integra fonti rinnovabili intermittenti come l'energia solare.\n\nSmart Grid gestisce attivamente la domanda/offerta dell'energia.\n\nAumentare la resilienza della rete e ridurre gli sprechi di energia sono vantaggi del Smart Grid.\n\nLe Smart Grid e i sistemi di stoccaggio sono fondamentali per gestire l'imprevedibilità della generazione ebilanciare dinamicamente la domanda e l'offerta in tempo reale.\n\nLa Smart Grid permette all'energia di fluire in due direzioni.\n\nLa Smart Grid gestisce la Generazione Distribuita.\n\nLa bidirezionalità della Smart Grid facilita l'integrazione di piccole fonti di produzione nella rete.\n\nLa Smart Grid permette all'energia di fluire dalla centrale all'utente e viceversa.\n\nLa Smart Grid permette l'integrazione di pannelli solari domestici nella rete.\n\nLa rete Smart Grid ha milioni di sensori e misuratori interconnessi.",
+      "questions": [
+        "Quali vantaggi offre la Smart Grid per la rete elettrica?",
+        "Come la Smart Grid gestisce la domanda/offerta dell'energia in tempo reale?",
+        "Perché la bidirezionalità della Smart Grid facilita l'integrazione di piccole fonti di produzione nella rete?"
+      ]
+    },
+    {
+      "doc_idx": 51,
+      "doc_title": "Doc_51",
+      "doc_content": "Ridurre i costi energetici regolando automaticamente l'uso in base all'occupazione reale, non a orari fissi, è l'obiettivo dell'efficienza energetica (Smart Building).\n\nUna Smart City utilizza tecnologie ICT e IoT per migliorare l'efficienza dei servizi urbani, la qualità della vita e l'interazione con i cittadini.\n\nL'obiettivo di una Smart City è ottimizzare la gestione delle risorse (energia, acqua, trasporti) in tempo reale.\n\nOttimizzazione delle reti e prevenzione degli sprechi tramite sensoristica sono funzioni della Smart City.",
+      "questions": [
+        "Qual è l'obiettivo dell'efficienza energetica nei Smart Building?",
+        "Come le Smart City utilizzano le tecnologie ICT e IoT?",
+        "Quali risorse vengono ottimizzate in una Smart City?"
+      ]
+    },
+    {
+      "doc_idx": 52,
+      "doc_title": "Doc_52",
+      "doc_content": "Il settore dei Pagamenti Digitali è guidato dall'innovazione e da una rigorosa regolamentazione.\n\nLa direttiva europea PSD2 ha rivoluzionato il panorama dei servizi di pagamento.\n\nL'obiettivo della direttiva PSD2 è aumentare la sicurezza dei pagamenti e promuovere l'innovazione e la concorrenza in Europa.\n\nLa direttiva PSD2 richiede la SCA (Strong Customer Authentication) per la maggior parte delle transazioni online.\n\nLa SCA (Strong Customer Authentication) richiede autenticazione a due o più fattori.\n\nPCI DSS (Payment Card Industry Data Security Standard) è un standard di sicurezza globale obbligatorio per qualsiasi entità che memorizza, elabora o trasmette dati di titolari di carta.\n\nLa non conformità al PCI DSS può portare a sanzioni e alla revoca della capacità di accettare pagamenti con carta.",
+      "questions": [
+        "Qual è l'obiettivo principale della direttiva europea PSD2?",
+        "Che cosa richiede la direttiva PSD2 per le transazioni online?",
+        "Quali sono le conseguenze della non conformità al PCI DSS?"
+      ]
+    },
+    {
+      "doc_idx": 53,
+      "doc_title": "Doc_53",
+      "doc_content": "Open Banking obbliga le banche tradizionali a condividere i dati finanziari dei clienti tramite API sicure con Terze Parti Autorizzate (TPPs).\n\nTerze Parti Autorizzate (TPPs) includono PISP (Payment Initiation Service Providers) e AISP (Account Information Service Providers).\n\nPISP possono avviare pagamenti direttamente dal conto corrente.\n\nIl processo di un pagamento e-commerce coinvolge quattro parti.\n\nIl merchant riceve l'ordine tramite la piattaforma di pagamento (PSP - Payment Service Provider).\n\nCAC (Customer Acquisition Cost) è il costo totale (Marketing + Vendite) per acquisire un nuovo cliente.\n\nCPA (Cost Per Acquisition) è il costo per ottenere un cliente o una conversione definita (es. un'iscrizione).\n\nCAC (Customer Acquisition Cost) è il costo totale di marketing e vendita per acquisire un cliente che effettua un acquisto.\n\nSEM (Search Engine Marketing) utilizza principalmente PPC (Pay-Per-Click) come modello di costo.\n\nPPC (Pay-Per-Click) è un modello di costo in cui si paga solo quando un utente clicca sull'annuncio (basato su aste di keyword).\n\nPiattaforme come Google Ads e Bing Ads sono usate per SEM.",
+      "questions": [
+        "Quali sono le funzionalità di un PISP all'interno del sistema Open Banking?",
+        "Quali sono le principali differenze tra CAC e CPA nell'acquisizione di nuovi clienti?",
+        "Come funziona il modello di costo PPC nel contesto di Search Engine Marketing?"
+      ]
+    },
+    {
+      "doc_idx": 54,
+      "doc_title": "Doc_54",
+      "doc_content": "La transizione dai motori a combustione interna (ICE) ai veicoli elettrici a batteria (BEV) è guidata da imperativi ambientali e innovazione tecnologica.\n\nBEV (Battery Electric Vehicle) utilizza esclusivamente un motore elettrico; l'energia proviene da una batteria ricaricabile esternamente (zero emissioni al tubo di scarico).\n\nPHEV (Plug-in Hybrid Electric Vehicle) combina motore a combustione e motore elettrico; può percorrere brevi distanze in modalità elettrica, ma dipende dal carburante per l'autonomia estesa.\n\nV2G (Vehicle-to-Grid) è una tecnologia che permette ai veicoli elettrici di restituire energia immagazzinata nella batteria alla rete elettrica quando il veicolo è collegato e non in uso.\n\nV2G (Vehicle-to-Grid) trasforma i veicoli elettrici in asset energetici.\n\nV2X (Vehicle-to-Everything) permette al veicolo di comunicare con altri veicoli (V2V), infrastrutture (V2I) e la rete.\n\nV2X scambia dati su traffico e pericoli.\n\nV2X prevede gli incidenti che il veicolo non può vedere direttamente (es. curve cieche).\n\nVehicle-to-Grid (V2G) è una tecnologia che permette ai veicoli elettrici di immettere energia nella rete.\n\nVehicle-to-Grid (V2G) trasforma i veicoli BEV in unità di accumulo distribuite.\n\nVehicle-to-Grid (V2G) bilancia i carichi di rete.",
+      "questions": [
+        "Quali sono le principali differenze tra un BEV e un PHEV?",
+        "Come funziona la tecnologia V2G in relazione agli automezzi elettrici?",
+        "In che modo contribuisce la tecnologia V2X all'sicurezza dei veicoli?"
+      ]
+    },
+    {
+      "doc_idx": 55,
+      "doc_title": "Doc_55",
+      "doc_content": "SaaS (Software as a Service) è il modello di consegna predominante per le applicazioni aziendali, fornito e gestito interamente dal vendor.\n\nI tre principali modelli che definiscono il livello di gestione e responsabilità del cliente sono IaaS, PaaS e SaaS.\n\nIl cliente gestisce sistema operativo, dati e applicazioni in un modello IaaS.\n\nIl provider gestisce virtualizzazione, server, storage e rete in un modello IaaS.\n\nIl provider gestisce anche il sistema operativo e l'ambiente di runtime (es. database) in un modello PaaS.\n\nIl provider gestisce l'intera pila in un modello SaaS.\n\nIl cliente utilizza semplicemente l'applicazione tramite interfaccia web o API in un modello SaaS.\n\nSalesforce è un esempio di SaaS.\n\nSlack è un esempio di SaaS.\n\nGmail è un esempio di SaaS.\n\nInfrastructure as Code (IaC) è la gestione e la fornitura dell'infrastruttura IT (rete, macchine virtuali, server) utilizzando file di configurazione e codice versionabile (es. con Terraform o Ansible).",
+      "questions": [
+        "Quali sono i principali modelli che definiscono il livello di gestione e responsabilità del cliente?",
+        "In quale modello il provider gestisce l'intera pila?",
+        "Che tipo di applicazione è Slack e perché?"
+      ]
+    },
+    {
+      "doc_idx": 56,
+      "doc_title": "Doc_56",
+      "doc_content": "AgriTech applica l'innovazione per aumentare l'efficienza, la resa e la sostenibilità in agricoltura.\n\nIl Vertical Farming è una componente chiave dell'AgriTech che sposta la produzione in ambienti urbani e controllati.\n\nL'idroponica riduce significativamente (fino al 90%) il consumo di acqua rispetto all'agricoltura tradizionale.\n\nIl Vertical Farming permette una produzione continua (tutto l'anno).\n\nIl Vertical Farming offre una resa per metro quadro notevolmente superiore.\n\nIl Vertical Farming consente la produzione in aree urbane.\n\nIl Vertical Farming riduce le emissioni legate al trasporto (*food miles*).",
+      "questions": [
+        "Quali sono i vantaggi del Vertical Farming rispetto all'agricoltura tradizionale?",
+        "Quanto può essere ridotto il consumo d'acqua utilizzando l'idroponica?",
+        "Perché il Vertical Farming è considerato sostenibile?"
+      ]
+    },
+    {
+      "doc_idx": 57,
+      "doc_title": "Doc_57",
+      "doc_content": "Il Telerilevamento è la raccolta di dati sulla Terra tramite sensori orbitali.\n\nGli LEO vengono utilizzati per telerilevamento e internet (es. Starlink).\n\nLe costellazioni di satelliti LEO sono usate per telerilevamento e internet.\n\nLa risoluzione spettrale indica il numero e la larghezza delle bande di frequenza luminosa catturate.\n\nLa risoluzione spettrale include esempi come Infrarosso vicino o Termico.\n\nLa risoluzione temporale indica la frequenza con cui un satellite sorvola la stessa area.\n\nL'Edge Computing nello Spazio esegue l'elaborazione dei dati direttamente a bordo del satellite.\n\nL'Edge Computing nello Spazio riduce il volume dei dati da inviare a terra.\n\nL'Edge Computing nello Spazio minimizza i costi di trasmissione.\n\nL'Edge Computing nello Spazio riduce la latenza.",
+      "questions": [
+        "Quali tipi di dati possono essere raccolti attraverso il telerilevamento?",
+        "Come si definisce la risoluzione spettrale in ambito di telerilevamento?",
+        "Perché l'Edge Computing nello Spazio è utile nel contesto del telerilevamento?"
+      ]
+    },
+    {
+      "doc_idx": 58,
+      "doc_title": "Doc_58",
+      "doc_content": "Gli GEO (Geostationary Orbit) si trovano a 35.786 km dalla superficie terrestre.\n\nGli GEO vengono utilizzati per le telecomunicazioni e la meteorologia.\n\nLa Geospatial Analytics è l'analisi di dati che contengono informazioni sulla posizione (latitudine, longitudine, indirizzo).\n\nL'obiettivo della Geospatial Analytics è identificare pattern geografici, relazioni spaziali e tendenze per migliorare la pianificazione urbana, la logistica e la valutazione del rischio ambientale.\n\nLa Geocodifica è la conversione di un indirizzo testuale in coordinate geografiche (lat/lon).\n\nLa Geocodifica è cruciale per la logistica e la geomarketing.\n\nIl Reverse Geocoding è la conversione delle coordinate (lat/lon) in un indirizzo leggibile o un'entità amministrativa.",
+      "questions": [
+        "Quali sono le principali applicazioni degli GEO?",
+        "Qual è l'obiettivo principale della Geospatial Analytics?",
+        "Che cosa fa la Geocodifica?"
+      ]
+    },
+    {
+      "doc_idx": 59,
+      "doc_title": "Doc_59",
+      "doc_content": "I sistemi GIS (Geographic Information System) incrociano dati catastali con dati socio-demografici (densità, reddito) e di servizi (vicinanza a trasporti).\n\nI sistemi GIS incrociano dati catastali con dati socio-demografici (densità, reddito) e di servizi (vicinanza a trasporti).\n\nI sistemi GIS incrociano dati catastali con dati socio-demografici (densità, reddito) e di servizi (vicinanza a trasporti).\n\nPrevisione del valore di mercato (*predictive pricing*) basata su fattori ambientali e di accessibilità (Walkability score) è un vantaggio dell'utilizzo dei sistemi GIS.\n\nI due formati fondamentali per rappresentare la realtà geografica nei Sistemi Informativi Geografici (GIS) sono i dati vettoriali e i dati raster.\n\nI dati vettoriali hanno applicazioni nella mappatura di strade, confini amministrativi e punti di interesse (POI).",
+      "questions": [
+        "Quali tipi di dati vengono incrociati dai sistemi GIS?",
+        "Quali sono i due formati fondamentali per rappresentare la realtà geografica nei Sistemi Informativi Geografici (GIS)?",
+        "In cosa consiste il vantaggio della previsione del valore di mercato (*predictive pricing*) nei sistemi GIS?"
+      ]
+    },
+    {
+      "doc_idx": 60,
+      "doc_title": "Doc_60",
+      "doc_content": "La risoluzione spaziale delle immagini è la dimensione del più piccolo oggetto distinguibile.\n\nLa risoluzione spaziale è fondamentale per la mappatura dettagliata.\n\nLa risoluzione spaziale viene espressa in pixel (es. un pixel di 30 cm).\n\nLidar (Light Detection and Ranging) utilizza laser per creare mappe 3D ad alta risoluzione (profondità e forma).\n\nLidar è fondamentale per la mappatura precisa.\n\nMappatura HD fornisce il contesto statico (es. bordi delle corsie) come backup per la localizzazione.\n\nMappatura HD è ad alta definizione (centimetrica).",
+      "questions": [
+        "Qual è l'espressione usata per descrivere la risoluzione spaziale in un'immagine?",
+        "Per quale scopo la risoluzione spaziale è considerata fondamentale?",
+        "In quale unità viene espressa la risoluzione spaziale?"
+      ]
+    },
+    {
+      "doc_idx": 61,
+      "doc_title": "Doc_61",
+      "doc_content": "La rappresentazione della proprietà o di una frazione di essa tramite token digitali su Blockchain è definita come tokenizzazione immobiliare.\n\nLa Blockchain è un registro digitale decentralizzato e distribuito che registra le transazioni su molti computer, rendendo i dati immutabili e trasparenti.\n\nLe Criptovalute (come Bitcoin) sono applicazioni di questa tecnologia per trasferire valore.\n\nGli NFT (Non-Fungible Tokens) rappresentano la proprietà unica di un asset.\n\nToken fungibili (es. ETH, BTC) sono intercambiabili uno a uno.\n\nToken fungibili (es. ETH, BTC) rappresentano valore (valuta).\n\nToken non-fungibili (NFT) sono unici e non intercambiabili.\n\nToken non-fungibili (NFT) rappresentano la proprietà di un asset specifico (digitale o fisico).\n\nERC-20 è un standard per i token fungibili su Ethereum (usato per la maggior parte delle criptovalute e dei token di utilità).\n\nERC-721 è un standard per i token non-fungibili (NFT).\n\nLa tokenizzazione consiste nella suddivisione del testo in unità di input numeriche (token).",
+      "questions": [
+        "Qual è la definizione data per la tokenizzazione immobiliare?",
+        "Qual è la differenza tra token fungibili e token non-fungibili in termini di intercambiabilità?",
+        "Di quale standard si tratta quando viene menzionato ERC-721?"
+      ]
+    },
+    {
+      "doc_idx": 62,
+      "doc_title": "Doc_62",
+      "doc_content": "La crescita del **Quantum Computing (QC)** minaccia i sistemi di crittografia attuali, rendendo necessaria la ricerca **Post-Quantistica (PQC)**.\n\nL'**algoritmo di Shor** è un algoritmo quantistico in grado di fattorizzare numeri primi molto grandi in un tempo polinomiale.\n\nL'**algoritmo di Grover** è un algoritmo quantistico che accelera la ricerca in database non strutturati.\n\nL'**obiettivo della Crittografia Post-Quantistica (PQC)** è sviluppare nuovi algoritmi crittografici che siano **sicuri contro gli attacchi quantistici** (es. l'algoritmo di Shor).\n\nL'obiettivo della Crittografia Post-Quantistica (PQC) prevede che questi nuovi algoritmi possano essere eseguiti su hardware **classico**.\n\nI **standard della Crittografia Post-Quantistica (PQC)** includono *Lattice-based cryptography* (crittografia basata su reticoli) e *Hash-based signatures*.\n\nI candidati più promettenti scelti dal NIST (National Institute of Standards and Technology) per la standardizzazione globale della Crittografia Post-Quantistica (PQC) includono *Lattice-based cryptography* (crittografia basata su reticoli) e *Hash-based signatures*.",
+      "questions": [
+        "Qual è l'obiettivo della Crittografia Post-Quantistica (PQC)?",
+        "Su quale tipo di hardware devono essere eseguiti i nuovi algoritmi crittografici della PQC?",
+        "Quali sono i due candidati più promettenti scelti dal NIST per la standardizzazione della Crittografia Post-Quantistica?"
+      ]
+    },
+    {
+      "doc_idx": 63,
+      "doc_title": "Doc_63",
+      "doc_content": "Il **Quantum Computing (QC)** sfrutta i principi della meccanica quantistica per eseguire calcoli esponenzialmente più veloci su problemi specifici rispetto ai computer classici.\n\nL'**unità fondamentale di informazione quantistica** è chiamata Qubit.\n\nUn Qubit può esistere in uno stato di **sovraffondamento**, rappresentando contemporaneamente 0 e 1.\n\nDue o più Qubit possono essere collegati in modo tale che lo stato di uno influenza istantaneamente lo stato degli altri, indipendentemente dalla distanza, fenomeno noto come **entanglement (intreccio quantistico)**.",
+      "questions": [
+        "Qual è l'unità fondamentale di informazione utilizzata nel Quantum Computing?",
+        "In quale stato può esistere un Qubit e cosa significa?",
+        "Che fenomeno accade quando due o più Qubit sono collegati in modo tale che lo stato di uno influenza istantaneamente lo stato degli altri?"
+      ]
+    },
+    {
+      "doc_idx": 64,
+      "doc_title": "Doc_64",
+      "doc_content": "Gli algoritmi (es. screening del CV) possono perpetuare o amplificare i bias presenti nei dati storici.\n\nGli algoritmi possono penalizzare donne o minoranze.\n\nAncoraggio (Anchoring) è la tendenza ad affidarsi eccessivamente alla prima informazione (l'ancora) quando si prendono decisioni successive.\n\nBias di Conferma (Confirmation Bias) è la tendenza a cercare, interpretare e favorire le informazioni che confermano le proprie credenze preesistenti.\n\nLeggere solo articoli che supportano l'investimento già fatto e ignorare segnali negativi è un esempio del bias di conferma.\n\nGli LLM possono perpetuare o amplificare i bias (pregiudizi) presenti nel loro training data.\n\nGli LLM possono perpetuare stereotipi di genere, razza o politica.",
+      "questions": [
+        "Gli algoritmi possono penalizzare donne o minoranze?",
+        "Che cosa significa \"ancoraggio\" in psicologia?",
+        "Quali tipi di bias possono essere perpetuati dai grandi modelli di linguaggio?"
+      ]
+    },
+    {
+      "doc_idx": 65,
+      "doc_title": "Doc_65",
+      "doc_content": "Raccolta di prove di sicurezza ed efficacia durante l'intero ciclo di vita del dispositivo.\n\nRaccolta di dati pre-clinici e clinici per dimostrare la sicurezza e la performance.\n\nDigital Therapeutics devono soddisfare gli stessi standard di efficacia e sicurezza richiesti ai farmaci o ai dispositivi fisici.\n\nI Dispositivi Indossabili (Wearable Devices) hanno rivoluzionato il Monitoraggio Remoto del Paziente (RPM).\n\nI Dispositivi Indossabili permettono la raccolta continua e non invasiva di dati fisiologici al di fuori dell'ambiente clinico.\n\nLa raccolta di dati fisiologici da dispositivi indossabili si estende dalla prevenzione alla gestione delle malattie croniche.\n\nI sensori più comuni utilizzati nei dispositivi indossabili includono ECG/PPG e Accelerometri/Giroscopi.\n\nI sensori Accelerometri/Giroscopi sono usati per il tracciamento dell'attività fisica, il monitoraggio del sonno e la rilevazione delle cadute.\n\nI dispositivi 'Medico' devono dimostrare accuratezza e affidabilità equivalenti agli standard di laboratorio.\n\nI dati sanitari raccolti dai wearable, se usati per scopi clinici, devono essere gestiti con la massima sicurezza e conformità.\n\nI dati sanitari devono rimanere protetti quando vengono trasmessi dal dispositivo all'hub centrale (cloud).",
+      "questions": [
+        "Quali standard di efficacia e sicurezza devono soddisfare i Digital Therapeutics?",
+        "Come i Dispositivi Indossabili permettono la raccolta continua di dati fisiologici?",
+        "Quali sensori sono più comuni nei Dispositivi Indossabili e quali funzioni svolgono?"
+      ]
+    },
+    {
+      "doc_idx": 66,
+      "doc_title": "Doc_66",
+      "doc_content": "MLOps (Machine Learning Operations) è un insieme di pratiche che automatizzano, gestiscono e monitorano il ciclo di vita dei modelli di Machine Learning (ML), dall'addestramento alla distribuzione in produzione.\n\nL'obiettivo di MLOps è garantire affidabilità, scalabilità e reattività ai cambiamenti del mondo reale.\n\nI Large Language Models (LLM) sono modelli di Machine Learning basati sull'architettura Transformer.\n\nI LLM sono addestrati su enormi quantità di testo per comprendere, generare e manipolare il linguaggio umano.\n\nI LLM hanno rivoluzionato l'automazione dei compiti cognitivi e la creazione di contenuti.\n\nI meccanismi che consentono agli LLM di processare il linguaggio in modo sequenziale sono descritti in questa sezione.\n\nLe applicazioni efficaci degli LLM includono il riassunto/sintesi di documenti lunghi.\n\nLe applicazioni efficaci degli LLM includono l'aiuto alla programmazione (es. Copilot).\n\nLe applicazioni efficaci degli LLM includono l'analisi del sentiment o l'instradamento automatico delle richieste di assistenza (customer service).",
+      "questions": [
+        "Quali sono gli obiettivi principali dell'approccio MLOps?",
+        "Come gli LLM sono addestrati per comprendere il linguaggio umano?",
+        "Quali sono alcune applicazioni efficaci degli LLM?"
+      ]
+    },
+    {
+      "doc_idx": 67,
+      "doc_title": "Doc_67",
+      "doc_content": "Il **Product Management** è la disciplina che si occupa dell'intero ciclo di vita di un prodotto o servizio, dalla sua concezione al lancio, crescita e eventuale ritiro.\n\nIl ruolo principale del **Product Management** è identificare i bisogni del mercato e definire il 'perché', 'cosa' e 'quando' sviluppare, allineando business, tecnologia e utente.\n\nLa **Product Vision** è lo stato desiderato e a lungo termine del prodotto e l'impatto che avrà sul mondo/mercato (l'obiettivo finale).\n\nLa **Product Vision** fornisce l'orientamento strategico e la motivazione (il 'perché').\n\nLa **Roadmap del Prodotto** è una panoramica visiva e strategica che comunica la direzione, le priorità e i risultati attesi (non una lista di compiti rigida).\n\nLa **Roadmap del Prodotto** ha come focus prioritizzare il valore per l'utente e gli obiettivi di business (non solo le funzionalità).\n\nIl Product Owner (PO) massimizza il valore del prodotto.\n\nIl Product Owner è responsabile del Product Backlog (lista prioritizzata delle funzionalità).",
+      "questions": [
+        "Quali sono i tre aspetti principali che il Product Management deve definire durante lo sviluppo di un prodotto?",
+        "Cosa rappresenta la Product Vision e in quale modo influisce sulle decisioni del team?",
+        "Qual è l'importanza della Roadmap del Prodotto e come differisce da una semplice lista di compiti?"
+      ]
+    },
+    {
+      "doc_idx": 68,
+      "doc_title": "Doc_68",
+      "doc_content": "Il framework standard per tracciare le metriche di crescita lungo il ciclo di vita del cliente è il Funnel AARRR.\n\nLa fase Acquisizione del Funnel AARRR si concentra sulla scoperta del prodotto dagli utenti.\n\nIl KPI per la fase Acquisizione del Funnel AARRR è il traffico e il CTR.\n\nLa fase Attivazione del Funnel AARRR si concentra sulle prime 'Aha! Moments' degli utenti.\n\nIl KPI per la fase Attivazione del Funnel AARRR è il completamento dell'onboarding e il primo utilizzo critico.\n\nLa fase Fidelizzazione del Funnel AARRR si concentra sulla continuità dell'uso del prodotto dagli utenti.\n\nIl KPI per la fase Fidelizzazione del Funnel AARRR è il tasso di churn e la frequenza di login.\n\nLa fase Referenza del Funnel AARRR si concentra sulla capacità degli utenti di raccomandare il prodotto.\n\nIl KPI per la fase Referenza del Funnel AARRR è il Net Promoter Score e la referral rate.\n\nLa fase Ricavo del Funnel AARRR si concentra sul guadagno generato dal prodotto.\n\nIl KPI per la fase Ricavo del Funnel AARRR è il LTV e l'ARPU.",
+      "questions": [
+        "Quali sono i KPI per la fase di Acquisizione nel Funnel AARRR?",
+        "Qual è il KPI per misurare la fidelizzazione degli utenti nel Funnel AARRR?",
+        "Quali sono i KPI per la fase di Referenza nel Funnel AARRR?"
+      ]
+    },
+    {
+      "doc_idx": 69,
+      "doc_title": "Doc_69",
+      "doc_content": "La Robotica Industriale mira ad automatizzare compiti fisici complessi, ripetitivi o pericolosi.\n\nL'evoluzione dai robot tradizionali (operanti in gabbia) ai Cobots (Robot Collaborativi) sta democratizzando l'automazione.\n\nI robot tradizionali opera ad alta velocità/forza.\n\nI robot tradizionali richiedono gabbie fisiche per la sicurezza.\n\nI robot tradizionali hanno come focus la velocità e il carico utile.\n\nI Cobots sono progettati per operare in sicurezza vicino all'uomo.\n\nI Cobots spesso includono sensori di forza/coppia.\n\nI Cobots limitano il movimento in caso di contatto.\n\nI robot sono spesso integrati con il PLC (Programmable Logic Controller) della linea di produzione tramite protocolli industriali.\n\nI robot sono integrati con il PLC della linea di produzione per garantire la coerenza temporale e la gestione delle sequenze complesse.",
+      "questions": [
+        "Quali sono i principali aspetti sui quali i robot tradizionali si concentrano?",
+        "Perché i robot tradizionali necessitano di gabbie per la loro sicurezza?",
+        "In quale modo i Cobots differiscono dai robot tradizionali in termini di sicurezza?"
+      ]
+    }
+  ]
+}

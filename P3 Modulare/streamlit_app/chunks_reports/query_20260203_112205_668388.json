@@ -1,0 +1,24 @@
+{
+  "query_id": "query_20260203_112205_668388",
+  "timestamp": "2026-02-03T11:22:05.668492",
+  "query": "In base alle buone pratiche di valutazione e alle indicazioni normative, come dovresti comportarti rispetto alla documentazione presentata?\n\nA. Accettare sempre e comunque il transcript, perché è la documentazione ufficiale rilasciata dall’ateneo estero.\n\nB. Richiedere automaticamente la stessa documentazione aggiuntiva a tutti gli studenti, indipendentemente dal Paese di provenienza.\n\nC. Valutare se il transcript è sufficiente e, se necessario, richiedere ulteriore documentazione o una conferma ufficiale direttamente all’istituzione estera per verificare il superamento di tutti gli esami del primo anno. \n\nD. Chiedere allo studente di produrre una dichiarazione scritta che confermi il superamento di tutti gli esami, senza ulteriori verifiche.",
+  "QUERY_CHUNKS": [
+    {
+      "start": 407,
+      "end": 442
+    },
+    {
+      "start": 232,
+      "end": 247
+    },
+    {
+      "start": 138,
+      "end": 160
+    }
+  ],
+  "answer": "RISposta: C\n\nSpiegazione: La risposta corretта è C perché, secondo quanto espresso dal docente, l'università riconosce il valore dell'autonomia degli studente e considera che essi conoscano già il framework.normativo di.riferimento e siano in grado di fornire gli strumeni necessari per dimostrare il proprio curriculum. Pertanto, la scelta giusta è quella di valutarе se il trascript sia sufficiente oppure no, e richiede ulteriori chiarimenti solo se necessari.",
+  "extra_info": {
+    "is_quiz": true,
+    "extracted_answer": "C"
+  }
+}

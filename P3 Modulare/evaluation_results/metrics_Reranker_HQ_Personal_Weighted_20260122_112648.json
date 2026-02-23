@@ -1,0 +1,23 @@
+{
+  "config": {
+    "reranker": true,
+    "hypothetical_questions": true,
+    "personal_rag": true,
+    "weighted_selector": true
+  },
+  "config_name": "Reranker_HQ_Personal_Weighted",
+  "timestamp": "20260122_112648",
+  "metrics": {
+    "rouge1": 0.2566623970417946,
+    "rouge2": 0.091490144120761,
+    "rougeL": 0.2065284235859496,
+    "bleu": 0.013857570905694167,
+    "bertscore_p": 0.6642411351203918,
+    "bertscore_r": 0.7683653235435486,
+    "bertscore_f1": 0.7117639780044556,
+    "relevance": 0.742421444406112,
+    "avg_response_time": 13.770320812861124,
+    "total_samples": 300,
+    "successful_samples": 300
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "config": "baseline",
+  "description": "Baseline (no personalization, no HQ)",
+  "personalization": false,
+  "hypothetical_questions": false,
+  "context_precision": 0.194444444425,
+  "context_recall": 0.21839080459770113,
+  "faithfulness": 0.15236796427972898,
+  "answer_relevancy": 0.8647051782944115,
+  "answer_correctness": 0.37476042236314444,
+  "avg_latency": 20.30017417271932,
+  "cache_hit_rate": 0.0,
+  "total_samples": 30
+}

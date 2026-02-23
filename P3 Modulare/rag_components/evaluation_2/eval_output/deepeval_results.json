@@ -1,0 +1,91 @@
+{
+  "answer_relevancy": 0.788235294117647,
+  "faithfulness": 0.9,
+  "contextual_relevancy": 0.06482905982905982,
+  "contextual_precision": 0.5166666666666666,
+  "contextual_recall": 0.6,
+  "hallucination": NaN,
+  "total_samples": 5,
+  "avg_latency": 12.802669095993043,
+  "cache_hit_rate": 0.0,
+  "failed_samples": 0,
+  "per_sample_scores": [
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.8333333333333334,
+      "contextual_relevancy": 0.07692307692307693,
+      "contextual_precision": 0.5833333333333333,
+      "contextual_recall": 1.0
+    },
+    {
+      "answer_relevancy": 0.6666666666666666,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.0,
+      "contextual_precision": 0,
+      "contextual_recall": 0.0
+    },
+    {
+      "answer_relevancy": 0.9411764705882353,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.06666666666666667,
+      "contextual_precision": 0,
+      "contextual_recall": 0.0
+    },
+    {
+      "answer_relevancy": 0.3333333333333333,
+      "faithfulness": 0.6666666666666666,
+      "contextual_relevancy": 0.125,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0
+    },
+    {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.05555555555555555,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0
+    }
+  ],
+  "per_specialization": {
+    "Gestione del Prodotto (Product Management)": {
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.8333333333333334,
+      "contextual_relevancy": 0.07692307692307693,
+      "contextual_precision": 0.5833333333333333,
+      "contextual_recall": 1.0,
+      "hallucination": 0.0
+    },
+    "Marketing Digitale / Performance": {
+      "answer_relevancy": 0.6666666666666666,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.0,
+      "contextual_precision": 0.0,
+      "contextual_recall": 0.0,
+      "hallucination": 0.0
+    },
+    "Data Science / Machine Learning (MLOps)": {
+      "answer_relevancy": 0.9411764705882353,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.06666666666666667,
+      "contextual_precision": 0.0,
+      "contextual_recall": 0.0,
+      "hallucination": 0.0
+    },
+    "E-commerce / CRO": {
+      "answer_relevancy": 0.3333333333333333,
+      "faithfulness": 0.6666666666666666,
+      "contextual_relevancy": 0.125,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0,
+      "hallucination": 0.0
+    },
+    "Gestione Progetti / Scrum e Agile": {
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "contextual_relevancy": 0.05555555555555555,
+      "contextual_precision": 1.0,
+      "contextual_recall": 1.0,
+      "hallucination": 0.0
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# Core ML/DL
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+
+# BitsAndBytes (solo Linux/macOS, opzionale su Windows)
+bitsandbytes; sys_platform != 'win32'
+
+# Embeddings & Retrieval
+sentence-transformers>=2.2.0
+scikit-learn>=1.3.0
+
+# Evaluation Metrics
+rouge-score>=0.1.2
+bert-score>=0.3.13
+nltk>=3.8.0
+
+# Utilities
+numpy>=1.24.0
+pandas
+tqdm>=4.65.0
+requests>=2.31.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# HuggingFace Hub
+huggingface-hub>=0.19.0

@@ -1,0 +1,2 @@
+config,description,personalization,hypothetical_questions,context_precision,context_recall,faithfulness,answer_relevancy,answer_correctness,avg_latency,cache_hit_rate,total_samples
+full,Full (Personalization + HQ),True,True,0.17777777775999998,0.28735632183908044,0.2280148665746492,0.7127874656085343,0.37808641106164065,24.882678151130676,0.0,30

@@ -1,0 +1,14 @@
+{
+  "config": "full",
+  "description": "Full (Personalization + HQ)",
+  "personalization": true,
+  "hypothetical_questions": true,
+  "context_precision": 0.716666666597222,
+  "context_recall": 0.7,
+  "faithfulness": 0.5048120154699103,
+  "answer_relevancy": 0.6098910664659605,
+  "answer_correctness": 0.49430754755471634,
+  "avg_latency": 16.921131904919942,
+  "cache_hit_rate": 0.0,
+  "total_samples": 30
+}

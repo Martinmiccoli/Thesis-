@@ -1,0 +1,476 @@
+# 🎨 RAG Assistant - Streamlit App (Modular v2.0)
+
+Interfaccia web modulare e professionale per **Hybrid RAG Pipeline**.
+
+---
+
+## 📁 **STRUTTURA**
+
+```
+streamlit_app/
+├── app.py                      # 🚀 Main entry point
+├── sidebar.py                  # 📊 Sidebar component
+├── chat.py                     # 💬 Chat interface
+├── analytics.py                # 📈 Analytics dashboard
+├── __init__.py                 # 📦 Package init
+├── config.toml                 # ⚙️ Streamlit config
+├── setup.sh                    # 🔧 Setup script
+├── run.sh                      # ▶️ Run script
+├── README.md                   # 📖 Questa guida
+├── utils/
+│   ├── __init__.py
+│   ├── pipeline_manager.py    # 🔄 Pipeline lifecycle
+│   └── session_state.py       # 💾 Session management
+└── components/
+    └── __init__.py             # (Future custom components)
+```
+
+---
+
+## ✨ **FEATURES**
+
+### **1. Architettura Modulare**
+- ✅ Componenti separati e riutilizzabili
+- ✅ Utils per logica business
+- ✅ Clean separation of concerns
+- ✅ Facile manutenzione ed estensione
+
+### **2. Pipeline Manager**
+- ✅ Lazy loading (carica solo quando serve)
+- ✅ Caching automatico con `@st.cache_resource`
+- ✅ Configurazione dinamica
+- ✅ Cleanup automatico risorse
+
+### **3. Session State Manager**
+- ✅ Inizializzazione centralizzata
+- ✅ Reset selettivo (chat/stats/all)
+- ✅ Stats tracking automatico
+- ✅ Config persistence
+
+### **4. UI Components**
+
+#### **Sidebar** (`sidebar.py`)
+- 👤 Configurazione utente
+- ⚙️ Pipeline config (RAG On-Demand, HQ)
+- 📊 Statistiche real-time
+- 🛠️ Session controls
+
+#### **Chat** (`chat.py`)
+- 💬 Interfaccia chat pulita
+- 🎯 Message metadata (strategy, latency)
+- 👍👎 Feedback system
+- 💡 Suggestion buttons
+
+#### **Analytics** (`analytics.py`)
+- 📈 Overview metrics
+- ⏱️ Latency chart (Plotly)
+- ⚡ Cache performance analysis
+- 💬 Message analysis
+- 👤 User profile dettagliato
+
+---
+
+## 🚀 **QUICK START**
+
+### **1. Setup (Prima Volta)**
+
+```bash
+cd streamlit_app
+bash setup.sh
+```
+
+### **2. Avvio**
+
+```bash
+bash run.sh
+```
+
+O manualmente:
+```bash
+streamlit run app.py --server.port 8501
+```
+
+### **3. Accesso**
+
+```
+http://localhost:8501
+```
+
+---
+
+## 📊 **TABS DISPONIBILI**
+
+### **Tab 1: 💬 Chat**
+
+```
+┌─────────────────────────────────────────────┐
+│  💬 Chat con RAG Assistant                  │
+│  ─────────────────────────────────────────  │
+│                                             │
+│  👋 Welcome message + Suggestions           │
+│                                             │
+│  👤 User: Query                             │
+│  🤖 Assistant: Risposta                     │
+│      🎯 STRATEGY • ⚡ CACHE • ⏱️ 0.15s      │
+│      [👍] [👎]                              │
+│                                             │
+│  [Scrivi la tua domanda...           ] [↑] │
+└─────────────────────────────────────────────┘
+```
+
+### **Tab 2: 📊 Analytics**
+
+```
+┌─────────────────────────────────────────────┐
+│  📊 Analytics Dashboard                     │
+│  ─────────────────────────────────────────  │
+│                                             │
+│  📈 Overview Metrics                        │
+│  [Query: 10] [Cache: 40%] [Lat: 2.3s]     │
+│                                             │
+│  ⏱️ Latency Chart (Plotly line chart)      │
+│                                             │
+│  ⚡ Cache Performance (Pie chart + stats)   │
+│                                             │
+│  💬 Message Analysis (Strategy bar chart)   │
+│                                             │
+│  👤 User Profile (Topics, satisfaction)     │
+└─────────────────────────────────────────────┘
+```
+
+---
+
+## 🔧 **ARCHITETTURA COMPONENTI**
+
+### **1. utils/pipeline_manager.py**
+
+```python
+from utils.pipeline_manager import PipelineManager
+
+manager = PipelineManager()
+pipeline = manager.get_pipeline(
+    enable_rag_on_demand=True,
+    enable_hq=False
+)
+
+result = pipeline.generate_answer(query, user_id="user_123")
+```
+
+**Features:**
+- Singleton pattern
+- Lazy loading + caching
+- Config-based reload
+- Cleanup automatico
+
+---
+
+### **2. utils/session_state.py**
+
+```python
+from utils.session_state import SessionState
+
+state = SessionState()
+state.initialize()
+
+# Add message
+state.add_message("user", "Hello")
+
+# Update stats
+state.update_stats(latency=2.5, from_cache=False)
+
+# Get stats
+stats = state.get_stats()
+```
+
+**Features:**
+- Centralizzata initialization
+- Stats tracking
+- Reset selettivo
+- Config persistence
+
+---
+
+### **3. sidebar.py**
+
+```python
+from sidebar import render_sidebar
+
+render_sidebar(state, pipeline_manager)
+```
+
+**Componenti:**
+- User config
+- Pipeline config
+- Statistics display
+- Session controls
+
+---
+
+### **4. chat.py**
+
+```python
+from chat import render_chat
+
+render_chat(state, pipeline_manager)
+```
+
+**Features:**
+- Welcome message
+- Message history
+- Metadata badges
+- Feedback buttons
+- Query processing
+
+---
+
+### **5. analytics.py**
+
+```python
+from analytics import render_analytics
+
+render_analytics(state, pipeline_manager)
+```
+
+**Visualizzazioni:**
+- Overview metrics (4 cards)
+- Latency chart (Plotly line)
+- Cache performance (Pie + bars)
+- Message analysis (Bar chart)
+- User profile (JSON + charts)
+
+---
+
+## ⚙️ **CONFIGURAZIONE**
+
+### **config.toml**
+
+```toml
+[theme]
+primaryColor = "#1976d2"      # Colore principale
+backgroundColor = "#ffffff"    # Sfondo
+
+[server]
+port = 8501                   # Porta server
+headless = true               # Modalità headless
+
+[browser]
+gatherUsageStats = false      # No telemetria
+```
+
+**Posizionamento:**
+- Automatico: `.streamlit/config.toml` (copiato da setup.sh)
+- Manuale: Copia `config.toml` in `.streamlit/`
+
+---
+
+## 🎯 **WORKFLOW SVILUPPO**
+
+### **Aggiungere Nuovo Component**
+
+```python
+# 1. Crea file in streamlit_app/
+# my_component.py
+
+def render_my_component(state, pipeline_manager):
+    st.subheader("My Component")
+    # Your code here
+
+# 2. Import in app.py
+from my_component import render_my_component
+
+# 3. Usa in main()
+def main():
+    # ...
+    render_my_component(state, pipeline_manager)
+```
+
+### **Aggiungere Utility Function**
+
+```python
+# 1. Crea in utils/
+# utils/my_utils.py
+
+def my_function():
+    pass
+
+# 2. Export in utils/__init__.py
+from .my_utils import my_function
+
+# 3. Import dove serve
+from utils.my_utils import my_function
+```
+
+---
+
+## 📊 **METRICHE & MONITORING**
+
+### **Session Stats (Sidebar)**
+
+Disponibili in real-time:
+- Total queries
+- Cache hit rate
+- Average latency
+- Session duration
+
+### **Analytics Tab**
+
+Dashboard completa con:
+- Overview cards
+- Latency trend chart
+- Cache performance analysis
+- Strategy distribution
+- User profile insights
+
+---
+
+## 🐛 **TROUBLESHOOTING**
+
+### **Problema: ModuleNotFoundError**
+
+```bash
+# Assicurati di essere nella directory corretta
+cd streamlit_app
+
+# Verifica struttura
+ls -la utils/
+ls -la components/
+
+# Verifica __init__.py esistono
+cat utils/__init__.py
+```
+
+### **Problema: Pipeline non si carica**
+
+```python
+# Check in pipeline_manager.py linea 22:
+project_root = Path(__file__).parent.parent.parent.parent
+
+# Assicurati che punti alla directory con:
+# - rag_query_transformation_pipeline.py
+# - hybrid_rag_pipeline.py
+# - kb_chunked.jsonl
+```
+
+### **Problema: Config non applicata**
+
+```bash
+# Verifica .streamlit/ esiste
+ls -la .streamlit/
+
+# Se non esiste, copia manualmente
+mkdir -p .streamlit
+cp config.toml .streamlit/
+```
+
+---
+
+## 🎨 **PERSONALIZZAZIONI**
+
+### **1. Cambia Colori**
+
+`config.toml`:
+```toml
+[theme]
+primaryColor = "#6366f1"      # Indigo
+backgroundColor = "#fafafa"    # Light gray
+```
+
+### **2. Aggiungi Suggestion Button**
+
+`chat.py` (funzione `_render_welcome`):
+```python
+with col4:
+    if st.button("Nuova domanda"):
+        st.session_state.suggestion = "La tua domanda..."
+        st.rerun()
+```
+
+### **3. Custom Analytics Chart**
+
+`analytics.py`:
+```python
+def _render_my_chart(state):
+    st.subheader("My Chart")
+    # Your Plotly code here
+    fig = go.Figure(...)
+    st.plotly_chart(fig)
+
+# Aggiungi in render_analytics():
+_render_my_chart(state)
+```
+
+---
+
+## 🚀 **VANTAGGI ARCHITETTURA MODULARE**
+
+### **vs Monolithic**
+
+| Feature | Monolithic | **Modular** | Vincitore |
+|---------|-----------|-------------|-----------|
+| **Manutenibilità** | Difficile | Facile | ✅ Modular |
+| **Testing** | Complesso | Semplice | ✅ Modular |
+| **Riutilizzo** | Basso | Alto | ✅ Modular |
+| **Scalabilità** | Limitata | Buona | ✅ Modular |
+| **Onboarding** | Lento | Veloce | ✅ Modular |
+| **Debug** | Complesso | Semplice | ✅ Modular |
+
+### **Separation of Concerns**
+
+```
+app.py              → Orchestration
+sidebar.py          → UI: Config & Stats
+chat.py             → UI: Chat Interface
+analytics.py        → UI: Dashboard
+pipeline_manager.py → Business: Pipeline Lifecycle
+session_state.py    → Business: State Management
+```
+
+---
+
+## 📚 **DIPENDENZE**
+
+```
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+
+# Already installed from pipeline:
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+```
+
+---
+
+## 🎓 **NEXT STEPS**
+
+1. ✅ **Test l'app:**
+   ```bash
+   cd streamlit_app
+   bash setup.sh
+   bash run.sh
+   ```
+
+2. ✅ **Esplora tabs:**
+   - Chat interface
+   - Analytics dashboard
+
+3. ✅ **Personalizza:**
+   - Modifica config.toml
+   - Aggiungi custom components
+   - Estendi analytics
+
+4. ✅ **Deploy:**
+   - Streamlit Cloud
+   - Docker container
+   - Server interno
+
+---
+
+## 📄 **LICENSE**
+
+MIT License - Copyright (c) 2025 Martin Miccoli
+
+---
+
+**🎉 Buon utilizzo della tua app modulare!**

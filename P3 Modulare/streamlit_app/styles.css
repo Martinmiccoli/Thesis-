@@ -1,0 +1,48 @@
+/* Aggiungi questo ALLA FINE del tuo styles.css esistente */
+
+/* =================================================================
+FIX CRITICO: Bug Icone Expander
+================================================================= */
+
+/* Metodo 1: Nascondi testo fallback icone Material */
+.streamlit-expanderHeader svg text {
+    display: none !important;
+}
+
+/* Metodo 2: Se il testo è ancora visibile, forzalo a 0 */
+span[data-testid="stExpanderToggleIcon"] {
+    font-size: 0 !important;
+    line-height: 0 !important;
+}
+
+/* Metodo 3: Ripristina icona SVG corretta */
+span[data-testid="stExpanderToggleIcon"] svg {
+    font-size: initial !important;
+    width: 24px !important;
+    height: 24px !important;
+    display: inline-block !important;
+}
+
+/* Metodo 4: Fallback con simboli Unicode se SVG non funziona */
+details:not([open]) > summary span[data-testid="stExpanderToggleIcon"]::after {
+    content: "▶" !important;
+    font-size: 14px !important;
+    display: inline-block !important;
+    margin-left: 4px;
+}
+
+details[open] > summary span[data-testid="stExpanderToggleIcon"]::after {
+    content: "▼" !important;
+    font-size: 14px !important;
+    display: inline-block !important;
+    margin-left: 4px;
+}
+
+/* Nascondi qualsiasi elemento che contenga "keyboard" nel testo */
+.streamlit-expanderHeader *:not(svg) {
+    overflow: hidden !important;
+}
+
+.streamlit-expanderHeader span:not([data-testid])::first-line {
+    font-size: inherit !important;
+}

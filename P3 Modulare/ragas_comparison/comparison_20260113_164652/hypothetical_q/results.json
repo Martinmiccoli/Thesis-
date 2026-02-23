@@ -1,0 +1,14 @@
+{
+  "config": "hypothetical_q",
+  "description": "Solo Hypothetical Questions",
+  "personalization": false,
+  "hypothetical_questions": true,
+  "context_precision": 0.16111111109499998,
+  "context_recall": 0.21264367816091953,
+  "faithfulness": 0.21634977223212518,
+  "answer_relevancy": 0.891604892938069,
+  "answer_correctness": 0.4150515589661083,
+  "avg_latency": 21.84348428249359,
+  "cache_hit_rate": 0.0,
+  "total_samples": 30
+}

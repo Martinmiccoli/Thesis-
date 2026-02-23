@@ -1,0 +1,14 @@
+{
+  "config": "personalization",
+  "description": "Solo RAG On-Demand",
+  "personalization": true,
+  "hypothetical_questions": false,
+  "context_precision": 0.194444444425,
+  "context_recall": 0.2528735632183908,
+  "faithfulness": 0.18671508644334728,
+  "answer_relevancy": 0.8657616795411883,
+  "answer_correctness": 0.3959683099430464,
+  "avg_latency": 21.0159317334493,
+  "cache_hit_rate": 0.0,
+  "total_samples": 30
+}
